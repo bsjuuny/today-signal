@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261130",
   "market": {
-    "kospiChange": 2.73,
-    "kosdaqChange": 2.44,
-    "kospiVolume": 11530.11,
+    "kospiChange": 3.33,
+    "kosdaqChange": 1.74,
+    "kospiVolume": 34624.37,
     "isIntraday": true,
-    "fetchedAt": "2026-11-30T00:05:04.231Z",
+    "fetchedAt": "2026-11-30T00:35:03.741Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5049.79",
-          "bstp_nmix_prdy_vrss": "134.11",
-          "bstp_nmix_prdy_ctrt": "2.73",
+          "bstp_nmix_prpr": "5079.57",
+          "bstp_nmix_prdy_vrss": "163.89",
+          "bstp_nmix_prdy_ctrt": "3.33",
           "prdy_vrss_sign": "2",
-          "acml_vol": "13172",
-          "acml_tr_pbmn": "1153011"
+          "acml_vol": "43410",
+          "acml_tr_pbmn": "3462437"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "726.32",
-          "bstp_nmix_prdy_vrss": "17.33",
-          "bstp_nmix_prdy_ctrt": "2.44",
+          "bstp_nmix_prpr": "721.30",
+          "bstp_nmix_prdy_vrss": "12.31",
+          "bstp_nmix_prdy_ctrt": "1.74",
           "prdy_vrss_sign": "2",
-          "acml_vol": "43489",
-          "acml_tr_pbmn": "528341"
+          "acml_vol": "151411",
+          "acml_tr_pbmn": "1912832"
         }
       }
     }
@@ -35,9 +35,237 @@
   "signals": {
     "instBuy": [],
     "foreignBuy": [],
-    "volumeSurge": [],
+    "volumeSurge": [
+      {
+        "stock": {
+          "code": "356680",
+          "name": "엑스게이트",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261130",
+            "securityGroup": "ST"
+          },
+          "price": 17670,
+          "priceChange": 3400,
+          "changePct": 23.83,
+          "open": 14690,
+          "high": 18140,
+          "low": 14680,
+          "volume": 4539573,
+          "avgVolume20": 1239028,
+          "marketCap": 5044
+        },
+        "supply": {
+          "code": "356680",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": -1,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": 2,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261130",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261127"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 30,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 802억",
+            "score": 10
+          },
+          {
+            "label": "거래량 3.7배 유입",
+            "score": 10
+          },
+          {
+            "label": "+23.8% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "060720",
+          "name": "KH바텍",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261130",
+            "securityGroup": "ST"
+          },
+          "price": 16700,
+          "priceChange": 2860,
+          "changePct": 20.66,
+          "open": 15620,
+          "high": 16700,
+          "low": 14950,
+          "volume": 3534445,
+          "avgVolume20": 957959,
+          "marketCap": 3954
+        },
+        "supply": {
+          "code": "060720",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": -1,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": 2,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261130",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261127"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 30,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 590억",
+            "score": 10
+          },
+          {
+            "label": "거래량 3.7배 유입",
+            "score": 10
+          },
+          {
+            "label": "+20.7% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      }
+    ],
     "strongDemand": [],
-    "momentum": []
+    "momentum": [
+      {
+        "stock": {
+          "code": "060720",
+          "name": "KH바텍",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261130",
+            "securityGroup": "ST"
+          },
+          "price": 16700,
+          "priceChange": 2860,
+          "changePct": 20.66,
+          "open": 15620,
+          "high": 16700,
+          "low": 14950,
+          "volume": 3534445,
+          "avgVolume20": 957959,
+          "marketCap": 3954
+        },
+        "supply": {
+          "code": "060720",
+          "instNetBuy": 0,
+          "instNetBuyAmt": 0,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": 0,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW"
+        },
+        "category": "MOMENTUM",
+        "grade": "B",
+        "score": 60,
+        "reasons": [
+          {
+            "label": "거래대금 590억 통과",
+            "score": 10
+          },
+          {
+            "label": "거래량 3.7배",
+            "score": 15
+          },
+          {
+            "label": "+20.7% 강세파동",
+            "score": 20
+          },
+          {
+            "label": "고가 근접 마감 (돌파 형태)",
+            "score": 15
+          }
+        ],
+        "passedFilter": true
+      }
+    ]
   },
-  "updatedAt": "2026-11-30T00:08:29.408Z"
+  "updatedAt": "2026-11-30T00:38:25.526Z"
 }
