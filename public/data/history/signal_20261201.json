@@ -1,0 +1,183 @@
+{
+  "status": "completed",
+  "date": "20261201",
+  "market": {
+    "kospiChange": 1.77,
+    "kosdaqChange": 0.78,
+    "kospiVolume": 11978.12,
+    "isIntraday": true,
+    "fetchedAt": "2026-12-01T00:05:04.108Z",
+    "quality": {
+      "status": "valid",
+      "issues": [],
+      "source": "KIS:FHPUP02100000",
+      "tradingValueUnit": "MILLION_KRW",
+      "raw": {
+        "kospi": {
+          "bstp_nmix_prpr": "5313.67",
+          "bstp_nmix_prdy_vrss": "92.50",
+          "bstp_nmix_prdy_ctrt": "1.77",
+          "prdy_vrss_sign": "2",
+          "acml_vol": "14180",
+          "acml_tr_pbmn": "1197812"
+        },
+        "kosdaq": {
+          "bstp_nmix_prpr": "742.31",
+          "bstp_nmix_prdy_vrss": "5.76",
+          "bstp_nmix_prdy_ctrt": "0.78",
+          "prdy_vrss_sign": "2",
+          "acml_vol": "38620",
+          "acml_tr_pbmn": "488999"
+        }
+      }
+    }
+  },
+  "signals": {
+    "instBuy": [],
+    "foreignBuy": [],
+    "volumeSurge": [
+      {
+        "stock": {
+          "code": "456010",
+          "name": "아이씨티케이",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261201",
+            "securityGroup": "ST"
+          },
+          "price": 27350,
+          "priceChange": 4150,
+          "changePct": 17.89,
+          "open": 23600,
+          "high": 27500,
+          "low": 22850,
+          "volume": 1479225,
+          "avgVolume20": 488262,
+          "marketCap": 4009
+        },
+        "supply": {
+          "code": "456010",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": 3,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": 3,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261201",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261130"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 20,
+        "reasons": [
+          {
+            "label": "거래량 3.0배 유입",
+            "score": 10
+          },
+          {
+            "label": "+17.9% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      }
+    ],
+    "strongDemand": [],
+    "momentum": [
+      {
+        "stock": {
+          "code": "456010",
+          "name": "아이씨티케이",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261201",
+            "securityGroup": "ST"
+          },
+          "price": 27350,
+          "priceChange": 4150,
+          "changePct": 17.89,
+          "open": 23600,
+          "high": 27500,
+          "low": 22850,
+          "volume": 1479225,
+          "avgVolume20": 488262,
+          "marketCap": 4009
+        },
+        "supply": {
+          "code": "456010",
+          "instNetBuy": 0,
+          "instNetBuyAmt": 0,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": 0,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW"
+        },
+        "category": "MOMENTUM",
+        "grade": "B",
+        "score": 60,
+        "reasons": [
+          {
+            "label": "거래대금 405억 통과",
+            "score": 10
+          },
+          {
+            "label": "거래량 3.0배",
+            "score": 15
+          },
+          {
+            "label": "+17.9% 강세파동",
+            "score": 20
+          },
+          {
+            "label": "고가 근접 마감 (돌파 형태)",
+            "score": 15
+          }
+        ],
+        "passedFilter": true
+      }
+    ]
+  },
+  "updatedAt": "2026-12-01T00:08:31.589Z"
+}
