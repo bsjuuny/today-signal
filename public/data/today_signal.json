@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261204",
   "market": {
-    "kospiChange": 1.19,
-    "kosdaqChange": -0.14,
-    "kospiVolume": 12232.61,
+    "kospiChange": 2.39,
+    "kosdaqChange": 0.11,
+    "kospiVolume": 39137.85,
     "isIntraday": true,
-    "fetchedAt": "2026-12-04T00:05:05.448Z",
+    "fetchedAt": "2026-12-04T00:35:18.290Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5584.12",
-          "bstp_nmix_prdy_vrss": "65.85",
-          "bstp_nmix_prdy_ctrt": "1.19",
+          "bstp_nmix_prpr": "5650.43",
+          "bstp_nmix_prdy_vrss": "132.16",
+          "bstp_nmix_prdy_ctrt": "2.39",
           "prdy_vrss_sign": "2",
-          "acml_vol": "14148",
-          "acml_tr_pbmn": "1223261"
+          "acml_vol": "52705",
+          "acml_tr_pbmn": "3913785"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "755.06",
-          "bstp_nmix_prdy_vrss": "-1.07",
-          "bstp_nmix_prdy_ctrt": "-0.14",
-          "prdy_vrss_sign": "5",
-          "acml_vol": "55108",
-          "acml_tr_pbmn": "651463"
+          "bstp_nmix_prpr": "756.93",
+          "bstp_nmix_prdy_vrss": "0.80",
+          "bstp_nmix_prdy_ctrt": "0.11",
+          "prdy_vrss_sign": "2",
+          "acml_vol": "207700",
+          "acml_tr_pbmn": "2399081"
         }
       }
     }
@@ -35,9 +35,94 @@
   "signals": {
     "instBuy": [],
     "foreignBuy": [],
-    "volumeSurge": [],
+    "volumeSurge": [
+      {
+        "stock": {
+          "code": "203650",
+          "name": "드림시큐리티",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261204",
+            "securityGroup": "ST"
+          },
+          "price": 3675,
+          "priceChange": 215,
+          "changePct": 6.21,
+          "open": 3660,
+          "high": 4200,
+          "low": 3650,
+          "volume": 23779441,
+          "avgVolume20": 6970883,
+          "marketCap": 3738
+        },
+        "supply": {
+          "code": "203650",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": 3,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": -2,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261204",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261203"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 30,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 874억",
+            "score": 10
+          },
+          {
+            "label": "거래량 3.4배 유입",
+            "score": 10
+          },
+          {
+            "label": "+6.2% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      }
+    ],
     "strongDemand": [],
     "momentum": []
   },
-  "updatedAt": "2026-12-04T00:08:32.600Z"
+  "updatedAt": "2026-12-04T00:38:43.393Z"
 }
