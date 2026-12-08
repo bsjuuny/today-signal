@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261208",
   "market": {
-    "kospiChange": -1.47,
-    "kosdaqChange": -2.34,
-    "kospiVolume": 7418.43,
+    "kospiChange": -0.01,
+    "kosdaqChange": -1.45,
+    "kospiVolume": 25251.47,
     "isIntraday": true,
-    "fetchedAt": "2026-12-08T00:05:04.278Z",
+    "fetchedAt": "2026-12-08T00:35:04.337Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5147.17",
-          "bstp_nmix_prdy_vrss": "-76.77",
-          "bstp_nmix_prdy_ctrt": "-1.47",
+          "bstp_nmix_prpr": "5223.64",
+          "bstp_nmix_prdy_vrss": "-0.30",
+          "bstp_nmix_prdy_ctrt": "-0.01",
           "prdy_vrss_sign": "5",
-          "acml_vol": "8629",
-          "acml_tr_pbmn": "741843"
+          "acml_vol": "34048",
+          "acml_tr_pbmn": "2525147"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "690.70",
-          "bstp_nmix_prdy_vrss": "-16.57",
-          "bstp_nmix_prdy_ctrt": "-2.34",
+          "bstp_nmix_prpr": "697.03",
+          "bstp_nmix_prdy_vrss": "-10.24",
+          "bstp_nmix_prdy_ctrt": "-1.45",
           "prdy_vrss_sign": "5",
-          "acml_vol": "39964",
-          "acml_tr_pbmn": "444724"
+          "acml_vol": "156619",
+          "acml_tr_pbmn": "1703663"
         }
       }
     }
@@ -35,12 +35,90 @@
   "signals": {
     "instBuy": [],
     "foreignBuy": [],
-    "volumeSurge": [],
+    "volumeSurge": [
+      {
+        "stock": {
+          "code": "067920",
+          "name": "이글루",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261208",
+            "securityGroup": "ST"
+          },
+          "price": 10530,
+          "priceChange": 850,
+          "changePct": 8.78,
+          "open": 9680,
+          "high": 11500,
+          "low": 9090,
+          "volume": 3652629,
+          "avgVolume20": 719574,
+          "marketCap": 1158
+        },
+        "supply": {
+          "code": "067920",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": 7,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261208",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261207"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 30,
+        "reasons": [
+          {
+            "label": "거래량 5배 폭발",
+            "score": 20
+          },
+          {
+            "label": "+8.8% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      }
+    ],
     "strongDemand": [],
     "momentum": []
   },
-  "suppressed": {
-    "reason": "시장 급락(코스피 -1.47%, 코스닥 -2.34%)"
-  },
-  "updatedAt": "2026-12-08T00:05:04.279Z"
+  "updatedAt": "2026-12-08T00:38:33.729Z"
 }
