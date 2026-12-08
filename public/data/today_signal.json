@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261208",
   "market": {
-    "kospiChange": -0.01,
-    "kosdaqChange": -1.45,
-    "kospiVolume": 25251.47,
+    "kospiChange": -0.9,
+    "kosdaqChange": -1.53,
+    "kospiVolume": 38604.29,
     "isIntraday": true,
-    "fetchedAt": "2026-12-08T00:35:04.337Z",
+    "fetchedAt": "2026-12-08T01:05:03.966Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5223.64",
-          "bstp_nmix_prdy_vrss": "-0.30",
-          "bstp_nmix_prdy_ctrt": "-0.01",
+          "bstp_nmix_prpr": "5177.17",
+          "bstp_nmix_prdy_vrss": "-46.77",
+          "bstp_nmix_prdy_ctrt": "-0.90",
           "prdy_vrss_sign": "5",
-          "acml_vol": "34048",
-          "acml_tr_pbmn": "2525147"
+          "acml_vol": "53919",
+          "acml_tr_pbmn": "3860429"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "697.03",
-          "bstp_nmix_prdy_vrss": "-10.24",
-          "bstp_nmix_prdy_ctrt": "-1.45",
+          "bstp_nmix_prpr": "696.45",
+          "bstp_nmix_prdy_vrss": "-10.82",
+          "bstp_nmix_prdy_ctrt": "-1.53",
           "prdy_vrss_sign": "5",
-          "acml_vol": "156619",
-          "acml_tr_pbmn": "1703663"
+          "acml_vol": "211804",
+          "acml_tr_pbmn": "2334471"
         }
       }
     }
@@ -36,6 +36,90 @@
     "instBuy": [],
     "foreignBuy": [],
     "volumeSurge": [
+      {
+        "stock": {
+          "code": "053300",
+          "name": "한국정보인증",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261208",
+            "securityGroup": "ST"
+          },
+          "price": 11570,
+          "priceChange": 630,
+          "changePct": 5.76,
+          "open": 11020,
+          "high": 11920,
+          "low": 10310,
+          "volume": 21140787,
+          "avgVolume20": 2448145,
+          "marketCap": 4578
+        },
+        "supply": {
+          "code": "053300",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": 5,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": 4,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261208",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261207"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "B",
+        "score": 50,
+        "reasons": [
+          {
+            "label": "초대형 거래대금 2446억",
+            "score": 20
+          },
+          {
+            "label": "거래량 9배 폭발",
+            "score": 20
+          },
+          {
+            "label": "+5.8% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
       {
         "stock": {
           "code": "067920",
@@ -48,15 +132,15 @@
             "checkedOn": "20261208",
             "securityGroup": "ST"
           },
-          "price": 10530,
-          "priceChange": 850,
-          "changePct": 8.78,
+          "price": 10630,
+          "priceChange": 950,
+          "changePct": 9.81,
           "open": 9680,
           "high": 11500,
           "low": 9090,
-          "volume": 3652629,
+          "volume": 4657499,
           "avgVolume20": 719574,
-          "marketCap": 1158
+          "marketCap": 1169
         },
         "supply": {
           "code": "067920",
@@ -106,11 +190,11 @@
         "score": 30,
         "reasons": [
           {
-            "label": "거래량 5배 폭발",
+            "label": "거래량 6배 폭발",
             "score": 20
           },
           {
-            "label": "+8.8% 급등",
+            "label": "+9.8% 급등",
             "score": 10
           }
         ],
@@ -118,7 +202,62 @@
       }
     ],
     "strongDemand": [],
-    "momentum": []
+    "momentum": [
+      {
+        "stock": {
+          "code": "053300",
+          "name": "한국정보인증",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261208",
+            "securityGroup": "ST"
+          },
+          "price": 11570,
+          "priceChange": 630,
+          "changePct": 5.76,
+          "open": 11020,
+          "high": 11920,
+          "low": 10310,
+          "volume": 21140787,
+          "avgVolume20": 2448145,
+          "marketCap": 4578
+        },
+        "supply": {
+          "code": "053300",
+          "instNetBuy": 0,
+          "instNetBuyAmt": 0,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": 0,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW"
+        },
+        "category": "MOMENTUM",
+        "grade": "B",
+        "score": 50,
+        "reasons": [
+          {
+            "label": "초대형 거래대금 2446억",
+            "score": 25
+          },
+          {
+            "label": "거래량 8.6배",
+            "score": 15
+          },
+          {
+            "label": "+5.8% 상승",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      }
+    ]
   },
-  "updatedAt": "2026-12-08T00:38:33.729Z"
+  "updatedAt": "2026-12-08T01:08:25.741Z"
 }
