@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261214",
   "market": {
-    "kospiChange": 1.66,
-    "kosdaqChange": 3.14,
-    "kospiVolume": 22155.59,
+    "kospiChange": 2.47,
+    "kosdaqChange": 3.87,
+    "kospiVolume": 32836.12,
     "isIntraday": true,
-    "fetchedAt": "2026-12-14T00:35:06.876Z",
+    "fetchedAt": "2026-12-14T01:05:14.362Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5148.26",
-          "bstp_nmix_prdy_vrss": "83.94",
-          "bstp_nmix_prdy_ctrt": "1.66",
+          "bstp_nmix_prpr": "5189.27",
+          "bstp_nmix_prdy_vrss": "124.95",
+          "bstp_nmix_prdy_ctrt": "2.47",
           "prdy_vrss_sign": "2",
-          "acml_vol": "33706",
-          "acml_tr_pbmn": "2215559"
+          "acml_vol": "49332",
+          "acml_tr_pbmn": "3283612"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "730.10",
-          "bstp_nmix_prdy_vrss": "22.22",
-          "bstp_nmix_prdy_ctrt": "3.14",
+          "bstp_nmix_prpr": "735.26",
+          "bstp_nmix_prdy_vrss": "27.38",
+          "bstp_nmix_prdy_ctrt": "3.87",
           "prdy_vrss_sign": "2",
-          "acml_vol": "154374",
-          "acml_tr_pbmn": "1915997"
+          "acml_vol": "219687",
+          "acml_tr_pbmn": "2704842"
         }
       }
     }
@@ -48,15 +48,15 @@
             "checkedOn": "20261214",
             "securityGroup": "ST"
           },
-          "price": 3105,
-          "priceChange": 625,
-          "changePct": 25.2,
+          "price": 3150,
+          "priceChange": 670,
+          "changePct": 27.02,
           "open": 2965,
           "high": 3220,
           "low": 2835,
-          "volume": 13805814,
+          "volume": 16656744,
           "avgVolume20": 1297015,
-          "marketCap": 1867
+          "marketCap": 1894
         },
         "supply": {
           "code": "289080",
@@ -103,14 +103,102 @@
         },
         "category": "VOLUME_SURGE",
         "grade": "C",
-        "score": 30,
+        "score": 40,
         "reasons": [
           {
-            "label": "거래량 11배 폭발",
+            "label": "대규모 거래대금 525억",
+            "score": 10
+          },
+          {
+            "label": "거래량 13배 폭발",
             "score": 20
           },
           {
-            "label": "+25.2% 급등",
+            "label": "+27.0% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "041460",
+          "name": "한국전자인증",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261214",
+            "securityGroup": "ST"
+          },
+          "price": 5680,
+          "priceChange": 945,
+          "changePct": 19.96,
+          "open": 4800,
+          "high": 5930,
+          "low": 4790,
+          "volume": 14218514,
+          "avgVolume20": 4629870,
+          "marketCap": 1047
+        },
+        "supply": {
+          "code": "041460",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": 2,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": -1,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261214",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261211"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 30,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 808억",
+            "score": 10
+          },
+          {
+            "label": "거래량 3.1배 유입",
+            "score": 10
+          },
+          {
+            "label": "+20.0% 급등",
             "score": 10
           }
         ],
@@ -118,7 +206,62 @@
       }
     ],
     "strongDemand": [],
-    "momentum": []
+    "momentum": [
+      {
+        "stock": {
+          "code": "041460",
+          "name": "한국전자인증",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261214",
+            "securityGroup": "ST"
+          },
+          "price": 5680,
+          "priceChange": 945,
+          "changePct": 19.96,
+          "open": 4800,
+          "high": 5930,
+          "low": 4790,
+          "volume": 14218514,
+          "avgVolume20": 4629870,
+          "marketCap": 1047
+        },
+        "supply": {
+          "code": "041460",
+          "instNetBuy": 0,
+          "instNetBuyAmt": 0,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": 0,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW"
+        },
+        "category": "MOMENTUM",
+        "grade": "B",
+        "score": 45,
+        "reasons": [
+          {
+            "label": "거래대금 808억 통과",
+            "score": 10
+          },
+          {
+            "label": "거래량 3.1배",
+            "score": 15
+          },
+          {
+            "label": "+20.0% 강세파동",
+            "score": 20
+          }
+        ],
+        "passedFilter": true
+      }
+    ]
   },
-  "updatedAt": "2026-12-14T00:38:24.202Z"
+  "updatedAt": "2026-12-14T01:09:07.411Z"
 }
