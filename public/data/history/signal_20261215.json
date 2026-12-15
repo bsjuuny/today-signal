@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261215",
   "market": {
-    "kospiChange": -1.07,
-    "kosdaqChange": 0.48,
-    "kospiVolume": 24086.97,
+    "kospiChange": -2.44,
+    "kosdaqChange": -0.68,
+    "kospiVolume": 37206.57,
     "isIntraday": true,
-    "fetchedAt": "2026-12-15T00:35:05.484Z",
+    "fetchedAt": "2026-12-15T01:05:05.450Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5076.47",
-          "bstp_nmix_prdy_vrss": "-54.77",
-          "bstp_nmix_prdy_ctrt": "-1.07",
+          "bstp_nmix_prpr": "5006.01",
+          "bstp_nmix_prdy_vrss": "-125.23",
+          "bstp_nmix_prdy_ctrt": "-2.44",
           "prdy_vrss_sign": "5",
-          "acml_vol": "30763",
-          "acml_tr_pbmn": "2408697"
+          "acml_vol": "52028",
+          "acml_tr_pbmn": "3720657"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "737.71",
-          "bstp_nmix_prdy_vrss": "3.54",
-          "bstp_nmix_prdy_ctrt": "0.48",
-          "prdy_vrss_sign": "2",
-          "acml_vol": "127356",
-          "acml_tr_pbmn": "1789289"
+          "bstp_nmix_prpr": "729.21",
+          "bstp_nmix_prdy_vrss": "-4.96",
+          "bstp_nmix_prdy_ctrt": "-0.68",
+          "prdy_vrss_sign": "5",
+          "acml_vol": "177537",
+          "acml_tr_pbmn": "2511368"
         }
       }
     }
@@ -35,149 +35,12 @@
   "signals": {
     "instBuy": [],
     "foreignBuy": [],
-    "volumeSurge": [
-      {
-        "stock": {
-          "code": "420610",
-          "name": "인텔리빅스",
-          "market": "KOSDAQ",
-          "instrumentType": "STOCK",
-          "classification": {
-            "source": "KIS:CTPF1002R",
-            "version": 1,
-            "checkedOn": "20261215",
-            "securityGroup": "ST"
-          },
-          "price": 13280,
-          "priceChange": 2630,
-          "changePct": 24.69,
-          "open": 10740,
-          "high": 13300,
-          "low": 10610,
-          "volume": 3204692,
-          "avgVolume20": 777203,
-          "marketCap": 1505
-        },
-        "supply": {
-          "code": "420610",
-          "instNetBuy": null,
-          "instNetBuyAmt": null,
-          "instNetBuyEstimatedAmt": null,
-          "instConsecutiveDays": -4,
-          "foreignNetBuy": null,
-          "foreignNetBuyAmt": null,
-          "foreignNetBuyEstimatedAmt": null,
-          "foreignConsecutiveDays": 3,
-          "foreignHoldPct": 0,
-          "netBuyAmtUnit": "MILLION_KRW",
-          "quality": {
-            "expectedDate": "20261215",
-            "inst": {
-              "observationDate": null,
-              "quantitySource": "missing",
-              "amountSource": "missing",
-              "direction": "indeterminate",
-              "issues": [
-                "inst:quantity_missing",
-                "inst:amount_missing"
-              ]
-            },
-            "foreign": {
-              "observationDate": null,
-              "quantitySource": "missing",
-              "amountSource": "missing",
-              "direction": "indeterminate",
-              "issues": [
-                "foreign:quantity_missing",
-                "foreign:amount_missing"
-              ]
-            },
-            "issues": [
-              "inst:quantity_missing",
-              "inst:amount_missing",
-              "foreign:quantity_missing",
-              "foreign:amount_missing",
-              "history_date_mismatch:20261214"
-            ]
-          }
-        },
-        "category": "VOLUME_SURGE",
-        "grade": "C",
-        "score": 16,
-        "reasons": [
-          {
-            "label": "거래량 4.1배 유입",
-            "score": 10
-          },
-          {
-            "label": "+24.7% 급등",
-            "score": 10
-          }
-        ],
-        "passedFilter": true
-      }
-    ],
+    "volumeSurge": [],
     "strongDemand": [],
-    "momentum": [
-      {
-        "stock": {
-          "code": "420610",
-          "name": "인텔리빅스",
-          "market": "KOSDAQ",
-          "instrumentType": "STOCK",
-          "classification": {
-            "source": "KIS:CTPF1002R",
-            "version": 1,
-            "checkedOn": "20261215",
-            "securityGroup": "ST"
-          },
-          "price": 13280,
-          "priceChange": 2630,
-          "changePct": 24.69,
-          "open": 10740,
-          "high": 13300,
-          "low": 10610,
-          "volume": 3204692,
-          "avgVolume20": 777203,
-          "marketCap": 1505
-        },
-        "supply": {
-          "code": "420610",
-          "instNetBuy": 0,
-          "instNetBuyAmt": 0,
-          "instNetBuyEstimatedAmt": 0,
-          "instConsecutiveDays": 0,
-          "foreignNetBuy": 0,
-          "foreignNetBuyAmt": 0,
-          "foreignNetBuyEstimatedAmt": 0,
-          "foreignConsecutiveDays": 0,
-          "foreignHoldPct": 0,
-          "netBuyAmtUnit": "MILLION_KRW"
-        },
-        "category": "MOMENTUM",
-        "grade": "B",
-        "score": 48,
-        "reasons": [
-          {
-            "label": "거래대금 426억 통과",
-            "score": 10
-          },
-          {
-            "label": "거래량 4.1배",
-            "score": 15
-          },
-          {
-            "label": "+24.7% 강세파동",
-            "score": 20
-          },
-          {
-            "label": "고가 근접 마감 (돌파 형태)",
-            "score": 15
-          }
-        ],
-        "passedFilter": true
-      }
-    ]
+    "momentum": []
   },
-  "updatedAt": "2026-12-15T00:38:30.532Z"
+  "suppressed": {
+    "reason": "시장 급락(코스피 -2.44%, 코스닥 -0.68%)"
+  },
+  "updatedAt": "2026-12-15T01:05:05.450Z"
 }
