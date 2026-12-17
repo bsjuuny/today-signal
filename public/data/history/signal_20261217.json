@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261217",
   "market": {
-    "kospiChange": 1.91,
-    "kosdaqChange": 1,
-    "kospiVolume": 47838.76,
+    "kospiChange": 1.89,
+    "kosdaqChange": 1.28,
+    "kospiVolume": 55160.39,
     "isIntraday": true,
-    "fetchedAt": "2026-12-17T01:35:06.800Z",
+    "fetchedAt": "2026-12-17T02:05:06.898Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5136.06",
-          "bstp_nmix_prdy_vrss": "96.37",
-          "bstp_nmix_prdy_ctrt": "1.91",
+          "bstp_nmix_prpr": "5134.92",
+          "bstp_nmix_prdy_vrss": "95.23",
+          "bstp_nmix_prdy_ctrt": "1.89",
           "prdy_vrss_sign": "2",
-          "acml_vol": "81625",
-          "acml_tr_pbmn": "4783876"
+          "acml_vol": "92084",
+          "acml_tr_pbmn": "5516039"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "739.87",
-          "bstp_nmix_prdy_vrss": "7.35",
-          "bstp_nmix_prdy_ctrt": "1.00",
+          "bstp_nmix_prpr": "741.93",
+          "bstp_nmix_prdy_vrss": "9.41",
+          "bstp_nmix_prdy_ctrt": "1.28",
           "prdy_vrss_sign": "2",
-          "acml_vol": "219282",
-          "acml_tr_pbmn": "2981327"
+          "acml_vol": "258261",
+          "acml_tr_pbmn": "3514365"
         }
       }
     }
@@ -48,15 +48,15 @@
             "checkedOn": "20261217",
             "securityGroup": "ST"
           },
-          "price": 1792,
-          "priceChange": 199,
-          "changePct": 12.49,
+          "price": 1771,
+          "priceChange": 178,
+          "changePct": 11.17,
           "open": 1684,
           "high": 1995,
           "low": 1682,
-          "volume": 17712656,
+          "volume": 18606430,
           "avgVolume20": 1183194,
-          "marketCap": 1135
+          "marketCap": 1122
         },
         "supply": {
           "code": "419050",
@@ -106,11 +106,171 @@
         "score": 30,
         "reasons": [
           {
-            "label": "거래량 15배 폭발",
+            "label": "거래량 16배 폭발",
             "score": 20
           },
           {
-            "label": "+12.5% 급등",
+            "label": "+11.2% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "027360",
+          "name": "아주IB투자",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261217",
+            "securityGroup": "ST"
+          },
+          "price": 4195,
+          "priceChange": 185,
+          "changePct": 4.61,
+          "open": 3980,
+          "high": 4440,
+          "low": 3955,
+          "volume": 13620333,
+          "avgVolume20": 6315428,
+          "marketCap": 5082
+        },
+        "supply": {
+          "code": "027360",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": -1,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": -2,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261217",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261216"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 20,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 571억",
+            "score": 10
+          },
+          {
+            "label": "거래량 2.2배 유입",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "345290",
+          "name": "영광와이케이엠씨",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261217",
+            "securityGroup": "ST"
+          },
+          "price": 9780,
+          "priceChange": 270,
+          "changePct": 2.84,
+          "open": 9930,
+          "high": 10160,
+          "low": 9330,
+          "volume": 6665111,
+          "avgVolume20": 1735987,
+          "marketCap": 1416
+        },
+        "supply": {
+          "code": "345290",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": -1,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": -1,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261217",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261216"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 20,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 652억",
+            "score": 10
+          },
+          {
+            "label": "거래량 3.8배 유입",
             "score": 10
           }
         ],
@@ -131,15 +291,15 @@
             "checkedOn": "20261217",
             "securityGroup": "ST"
           },
-          "price": 1792,
-          "priceChange": 199,
-          "changePct": 12.49,
+          "price": 1771,
+          "priceChange": 178,
+          "changePct": 11.17,
           "open": 1684,
           "high": 1995,
           "low": 1682,
-          "volume": 17712656,
+          "volume": 18606430,
           "avgVolume20": 1183194,
-          "marketCap": 1135
+          "marketCap": 1122
         },
         "supply": {
           "code": "419050",
@@ -159,15 +319,15 @@
         "score": 55,
         "reasons": [
           {
-            "label": "거래대금 317억 통과",
+            "label": "거래대금 330억 통과",
             "score": 10
           },
           {
-            "label": "거래량 15배 폭주",
+            "label": "거래량 16배 폭주",
             "score": 25
           },
           {
-            "label": "+12.5% 강세파동",
+            "label": "+11.2% 강세파동",
             "score": 20
           }
         ],
@@ -175,5 +335,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-17T01:38:17.550Z"
+  "updatedAt": "2026-12-17T02:08:17.364Z"
 }
