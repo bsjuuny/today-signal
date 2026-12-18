@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261218",
   "market": {
-    "kospiChange": -0.43,
-    "kosdaqChange": -0.19,
-    "kospiVolume": 9961.38,
+    "kospiChange": 0.4,
+    "kosdaqChange": 1.01,
+    "kospiVolume": 25697.91,
     "isIntraday": true,
-    "fetchedAt": "2026-12-18T00:05:07.169Z",
+    "fetchedAt": "2026-12-18T00:35:06.023Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5131.75",
-          "bstp_nmix_prdy_vrss": "-21.91",
-          "bstp_nmix_prdy_ctrt": "-0.43",
-          "prdy_vrss_sign": "5",
-          "acml_vol": "10333",
-          "acml_tr_pbmn": "996138"
+          "bstp_nmix_prpr": "5174.17",
+          "bstp_nmix_prdy_vrss": "20.51",
+          "bstp_nmix_prdy_ctrt": "0.40",
+          "prdy_vrss_sign": "2",
+          "acml_vol": "35642",
+          "acml_tr_pbmn": "2569791"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "742.03",
-          "bstp_nmix_prdy_vrss": "-1.43",
-          "bstp_nmix_prdy_ctrt": "-0.19",
-          "prdy_vrss_sign": "5",
-          "acml_vol": "33868",
-          "acml_tr_pbmn": "503428"
+          "bstp_nmix_prpr": "750.99",
+          "bstp_nmix_prdy_vrss": "7.53",
+          "bstp_nmix_prdy_ctrt": "1.01",
+          "prdy_vrss_sign": "2",
+          "acml_vol": "127177",
+          "acml_tr_pbmn": "1912944"
         }
       }
     }
@@ -35,9 +35,94 @@
   "signals": {
     "instBuy": [],
     "foreignBuy": [],
-    "volumeSurge": [],
+    "volumeSurge": [
+      {
+        "stock": {
+          "code": "136540",
+          "name": "윈스테크넷",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261218",
+            "securityGroup": "ST"
+          },
+          "price": 26800,
+          "priceChange": 3100,
+          "changePct": 13.08,
+          "open": 23500,
+          "high": 27200,
+          "low": 23350,
+          "volume": 2997742,
+          "avgVolume20": 1276091,
+          "marketCap": 3291
+        },
+        "supply": {
+          "code": "136540",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": -1,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": 3,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261218",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261217"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 30,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 803억",
+            "score": 10
+          },
+          {
+            "label": "거래량 2.3배 유입",
+            "score": 10
+          },
+          {
+            "label": "+13.1% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      }
+    ],
     "strongDemand": [],
     "momentum": []
   },
-  "updatedAt": "2026-12-18T00:08:24.531Z"
+  "updatedAt": "2026-12-18T00:38:23.493Z"
 }
