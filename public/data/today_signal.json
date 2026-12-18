@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261218",
   "market": {
-    "kospiChange": 0.32,
-    "kosdaqChange": 0.96,
-    "kospiVolume": 72190.2,
+    "kospiChange": 0.18,
+    "kosdaqChange": 1.09,
+    "kospiVolume": 76040.09,
     "isIntraday": true,
-    "fetchedAt": "2026-12-18T03:05:06.424Z",
+    "fetchedAt": "2026-12-18T03:35:06.039Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5170.29",
-          "bstp_nmix_prdy_vrss": "16.63",
-          "bstp_nmix_prdy_ctrt": "0.32",
+          "bstp_nmix_prpr": "5162.75",
+          "bstp_nmix_prdy_vrss": "9.09",
+          "bstp_nmix_prdy_ctrt": "0.18",
           "prdy_vrss_sign": "2",
-          "acml_vol": "113236",
-          "acml_tr_pbmn": "7219020"
+          "acml_vol": "120885",
+          "acml_tr_pbmn": "7604009"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "750.62",
-          "bstp_nmix_prdy_vrss": "7.16",
-          "bstp_nmix_prdy_ctrt": "0.96",
+          "bstp_nmix_prpr": "751.55",
+          "bstp_nmix_prdy_vrss": "8.09",
+          "bstp_nmix_prdy_ctrt": "1.09",
           "prdy_vrss_sign": "2",
-          "acml_vol": "309467",
-          "acml_tr_pbmn": "4826109"
+          "acml_vol": "327430",
+          "acml_tr_pbmn": "5035535"
         }
       }
     }
@@ -36,6 +36,90 @@
     "instBuy": [],
     "foreignBuy": [],
     "volumeSurge": [
+      {
+        "stock": {
+          "code": "493410",
+          "name": "넥스아이",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261218",
+            "securityGroup": "ST"
+          },
+          "price": 5760,
+          "priceChange": 980,
+          "changePct": 20.5,
+          "open": 4825,
+          "high": 5890,
+          "low": 4640,
+          "volume": 9472251,
+          "avgVolume20": 1467252,
+          "marketCap": 2641
+        },
+        "supply": {
+          "code": "493410",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": -3,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261218",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261217"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 40,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 546억",
+            "score": 10
+          },
+          {
+            "label": "거래량 6배 폭발",
+            "score": 20
+          },
+          {
+            "label": "+20.5% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
       {
         "stock": {
           "code": "008970",
@@ -48,15 +132,15 @@
             "checkedOn": "20261218",
             "securityGroup": "ST"
           },
-          "price": 1488,
-          "priceChange": 78,
-          "changePct": 5.53,
+          "price": 1508,
+          "priceChange": 98,
+          "changePct": 6.95,
           "open": 1404,
           "high": 1600,
           "low": 1387,
-          "volume": 25934331,
+          "volume": 27574324,
           "avgVolume20": 5072612,
-          "marketCap": 1544
+          "marketCap": 1565
         },
         "supply": {
           "code": "008970",
@@ -106,87 +190,7 @@
             "score": 20
           },
           {
-            "label": "+5.5% 급등",
-            "score": 10
-          }
-        ],
-        "passedFilter": true
-      },
-      {
-        "stock": {
-          "code": "493410",
-          "name": "넥스아이",
-          "market": "KOSDAQ",
-          "instrumentType": "STOCK",
-          "classification": {
-            "source": "KIS:CTPF1002R",
-            "version": 1,
-            "checkedOn": "20261218",
-            "securityGroup": "ST"
-          },
-          "price": 5830,
-          "priceChange": 1050,
-          "changePct": 21.97,
-          "open": 4825,
-          "high": 5850,
-          "low": 4640,
-          "volume": 8256652,
-          "avgVolume20": 1467252,
-          "marketCap": 2673
-        },
-        "supply": {
-          "code": "493410",
-          "instNetBuy": null,
-          "instNetBuyAmt": null,
-          "instNetBuyEstimatedAmt": null,
-          "instConsecutiveDays": 1,
-          "foreignNetBuy": null,
-          "foreignNetBuyAmt": null,
-          "foreignNetBuyEstimatedAmt": null,
-          "foreignConsecutiveDays": -3,
-          "foreignHoldPct": 0,
-          "netBuyAmtUnit": "MILLION_KRW",
-          "quality": {
-            "expectedDate": "20261218",
-            "inst": {
-              "observationDate": null,
-              "quantitySource": "missing",
-              "amountSource": "missing",
-              "direction": "indeterminate",
-              "issues": [
-                "inst:quantity_missing",
-                "inst:amount_missing"
-              ]
-            },
-            "foreign": {
-              "observationDate": null,
-              "quantitySource": "missing",
-              "amountSource": "missing",
-              "direction": "indeterminate",
-              "issues": [
-                "foreign:quantity_missing",
-                "foreign:amount_missing"
-              ]
-            },
-            "issues": [
-              "inst:quantity_missing",
-              "inst:amount_missing",
-              "foreign:quantity_missing",
-              "foreign:amount_missing",
-              "history_date_mismatch:20261217"
-            ]
-          }
-        },
-        "category": "VOLUME_SURGE",
-        "grade": "C",
-        "score": 30,
-        "reasons": [
-          {
-            "label": "거래량 6배 폭발",
-            "score": 20
-          },
-          {
-            "label": "+22.0% 급등",
+            "label": "+7.0% 급등",
             "score": 10
           }
         ],
@@ -204,15 +208,15 @@
             "checkedOn": "20261218",
             "securityGroup": "ST"
           },
-          "price": 2755,
-          "priceChange": 415,
-          "changePct": 17.74,
+          "price": 2750,
+          "priceChange": 410,
+          "changePct": 17.52,
           "open": 2540,
           "high": 3040,
           "low": 2530,
-          "volume": 12559319,
+          "volume": 12962771,
           "avgVolume20": 2588985,
-          "marketCap": 830
+          "marketCap": 828
         },
         "supply": {
           "code": "062970",
@@ -259,14 +263,14 @@
         },
         "category": "VOLUME_SURGE",
         "grade": "C",
-        "score": 20,
+        "score": 30,
         "reasons": [
           {
-            "label": "거래량 4.9배 유입",
-            "score": 10
+            "label": "거래량 5배 폭발",
+            "score": 20
           },
           {
-            "label": "+17.7% 급등",
+            "label": "+17.5% 급등",
             "score": 10
           }
         ],
@@ -275,64 +279,6 @@
     ],
     "strongDemand": [],
     "momentum": [
-      {
-        "stock": {
-          "code": "493410",
-          "name": "넥스아이",
-          "market": "KOSDAQ",
-          "instrumentType": "STOCK",
-          "classification": {
-            "source": "KIS:CTPF1002R",
-            "version": 1,
-            "checkedOn": "20261218",
-            "securityGroup": "ST"
-          },
-          "price": 5830,
-          "priceChange": 1050,
-          "changePct": 21.97,
-          "open": 4825,
-          "high": 5850,
-          "low": 4640,
-          "volume": 8256652,
-          "avgVolume20": 1467252,
-          "marketCap": 2673
-        },
-        "supply": {
-          "code": "493410",
-          "instNetBuy": 0,
-          "instNetBuyAmt": 0,
-          "instNetBuyEstimatedAmt": 0,
-          "instConsecutiveDays": 0,
-          "foreignNetBuy": 0,
-          "foreignNetBuyAmt": 0,
-          "foreignNetBuyEstimatedAmt": 0,
-          "foreignConsecutiveDays": 0,
-          "foreignHoldPct": 0,
-          "netBuyAmtUnit": "MILLION_KRW"
-        },
-        "category": "MOMENTUM",
-        "grade": "B",
-        "score": 60,
-        "reasons": [
-          {
-            "label": "거래대금 481억 통과",
-            "score": 10
-          },
-          {
-            "label": "거래량 5.6배",
-            "score": 15
-          },
-          {
-            "label": "+22.0% 강세파동",
-            "score": 20
-          },
-          {
-            "label": "고가 근접 마감 (돌파 형태)",
-            "score": 15
-          }
-        ],
-        "passedFilter": true
-      },
       {
         "stock": {
           "code": "062970",
@@ -345,15 +291,15 @@
             "checkedOn": "20261218",
             "securityGroup": "ST"
           },
-          "price": 2755,
-          "priceChange": 415,
-          "changePct": 17.74,
+          "price": 2750,
+          "priceChange": 410,
+          "changePct": 17.52,
           "open": 2540,
           "high": 3040,
           "low": 2530,
-          "volume": 12559319,
+          "volume": 12962771,
           "avgVolume20": 2588985,
-          "marketCap": 830
+          "marketCap": 828
         },
         "supply": {
           "code": "062970",
@@ -373,15 +319,69 @@
         "score": 45,
         "reasons": [
           {
-            "label": "거래대금 346억 통과",
+            "label": "거래대금 356억 통과",
             "score": 10
           },
           {
-            "label": "거래량 4.9배",
+            "label": "거래량 5.0배",
             "score": 15
           },
           {
-            "label": "+17.7% 강세파동",
+            "label": "+17.5% 강세파동",
+            "score": 20
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "493410",
+          "name": "넥스아이",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261218",
+            "securityGroup": "ST"
+          },
+          "price": 5760,
+          "priceChange": 980,
+          "changePct": 20.5,
+          "open": 4825,
+          "high": 5890,
+          "low": 4640,
+          "volume": 9472251,
+          "avgVolume20": 1467252,
+          "marketCap": 2641
+        },
+        "supply": {
+          "code": "493410",
+          "instNetBuy": 0,
+          "instNetBuyAmt": 0,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": 0,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW"
+        },
+        "category": "MOMENTUM",
+        "grade": "B",
+        "score": 45,
+        "reasons": [
+          {
+            "label": "거래대금 546억 통과",
+            "score": 10
+          },
+          {
+            "label": "거래량 6.5배",
+            "score": 15
+          },
+          {
+            "label": "+20.5% 강세파동",
             "score": 20
           }
         ],
@@ -389,5 +389,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-18T03:08:10.287Z"
+  "updatedAt": "2026-12-18T03:38:10.250Z"
 }
