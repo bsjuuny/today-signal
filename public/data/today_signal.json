@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261218",
   "market": {
-    "kospiChange": 0.4,
-    "kosdaqChange": 1.01,
-    "kospiVolume": 25697.91,
+    "kospiChange": 1.33,
+    "kosdaqChange": 1.38,
+    "kospiVolume": 41744.27,
     "isIntraday": true,
-    "fetchedAt": "2026-12-18T00:35:06.023Z",
+    "fetchedAt": "2026-12-18T01:05:06.115Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5174.17",
-          "bstp_nmix_prdy_vrss": "20.51",
-          "bstp_nmix_prdy_ctrt": "0.40",
+          "bstp_nmix_prpr": "5222.04",
+          "bstp_nmix_prdy_vrss": "68.38",
+          "bstp_nmix_prdy_ctrt": "1.33",
           "prdy_vrss_sign": "2",
-          "acml_vol": "35642",
-          "acml_tr_pbmn": "2569791"
+          "acml_vol": "57710",
+          "acml_tr_pbmn": "4174427"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "750.99",
-          "bstp_nmix_prdy_vrss": "7.53",
-          "bstp_nmix_prdy_ctrt": "1.01",
+          "bstp_nmix_prpr": "753.73",
+          "bstp_nmix_prdy_vrss": "10.27",
+          "bstp_nmix_prdy_ctrt": "1.38",
           "prdy_vrss_sign": "2",
-          "acml_vol": "127177",
-          "acml_tr_pbmn": "1912944"
+          "acml_vol": "183866",
+          "acml_tr_pbmn": "2869703"
         }
       }
     }
@@ -48,15 +48,15 @@
             "checkedOn": "20261218",
             "securityGroup": "ST"
           },
-          "price": 26800,
-          "priceChange": 3100,
-          "changePct": 13.08,
+          "price": 25700,
+          "priceChange": 2000,
+          "changePct": 8.44,
           "open": 23500,
-          "high": 27200,
+          "high": 27550,
           "low": 23350,
-          "volume": 2997742,
+          "volume": 3978324,
           "avgVolume20": 1276091,
-          "marketCap": 3291
+          "marketCap": 3156
         },
         "supply": {
           "code": "136540",
@@ -103,18 +103,102 @@
         },
         "category": "VOLUME_SURGE",
         "grade": "C",
+        "score": 40,
+        "reasons": [
+          {
+            "label": "초대형 거래대금 1022억",
+            "score": 20
+          },
+          {
+            "label": "거래량 3.1배 유입",
+            "score": 10
+          },
+          {
+            "label": "+8.4% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "115440",
+          "name": "우리넷",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261218",
+            "securityGroup": "ST"
+          },
+          "price": 13240,
+          "priceChange": 1880,
+          "changePct": 16.55,
+          "open": 11810,
+          "high": 14250,
+          "low": 11100,
+          "volume": 3815119,
+          "avgVolume20": 985980,
+          "marketCap": 1429
+        },
+        "supply": {
+          "code": "115440",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": -1,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": 3,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261218",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261217"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
         "score": 30,
         "reasons": [
           {
-            "label": "대규모 거래대금 803억",
+            "label": "대규모 거래대금 505억",
             "score": 10
           },
           {
-            "label": "거래량 2.3배 유입",
+            "label": "거래량 3.9배 유입",
             "score": 10
           },
           {
-            "label": "+13.1% 급등",
+            "label": "+16.6% 급등",
             "score": 10
           }
         ],
@@ -122,7 +206,116 @@
       }
     ],
     "strongDemand": [],
-    "momentum": []
+    "momentum": [
+      {
+        "stock": {
+          "code": "136540",
+          "name": "윈스테크넷",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261218",
+            "securityGroup": "ST"
+          },
+          "price": 25700,
+          "priceChange": 2000,
+          "changePct": 8.44,
+          "open": 23500,
+          "high": 27550,
+          "low": 23350,
+          "volume": 3978324,
+          "avgVolume20": 1276091,
+          "marketCap": 3156
+        },
+        "supply": {
+          "code": "136540",
+          "instNetBuy": 0,
+          "instNetBuyAmt": 0,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": 0,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW"
+        },
+        "category": "MOMENTUM",
+        "grade": "B",
+        "score": 50,
+        "reasons": [
+          {
+            "label": "초대형 거래대금 1022억",
+            "score": 25
+          },
+          {
+            "label": "거래량 3.1배",
+            "score": 15
+          },
+          {
+            "label": "+8.4% 상승",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "115440",
+          "name": "우리넷",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261218",
+            "securityGroup": "ST"
+          },
+          "price": 13240,
+          "priceChange": 1880,
+          "changePct": 16.55,
+          "open": 11810,
+          "high": 14250,
+          "low": 11100,
+          "volume": 3815119,
+          "avgVolume20": 985980,
+          "marketCap": 1429
+        },
+        "supply": {
+          "code": "115440",
+          "instNetBuy": 0,
+          "instNetBuyAmt": 0,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": 0,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW"
+        },
+        "category": "MOMENTUM",
+        "grade": "B",
+        "score": 45,
+        "reasons": [
+          {
+            "label": "거래대금 505억 통과",
+            "score": 10
+          },
+          {
+            "label": "거래량 3.9배",
+            "score": 15
+          },
+          {
+            "label": "+16.6% 강세파동",
+            "score": 20
+          }
+        ],
+        "passedFilter": true
+      }
+    ]
   },
-  "updatedAt": "2026-12-18T00:38:23.493Z"
+  "updatedAt": "2026-12-18T01:08:20.072Z"
 }
