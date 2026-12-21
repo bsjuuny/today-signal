@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261221",
   "market": {
-    "kospiChange": 0.24,
+    "kospiChange": 0.4,
     "kosdaqChange": 1.29,
-    "kospiVolume": 36362.08,
+    "kospiVolume": 45779.33,
     "isIntraday": true,
-    "fetchedAt": "2026-12-21T01:05:05.501Z",
+    "fetchedAt": "2026-12-21T01:35:05.914Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5162.98",
-          "bstp_nmix_prdy_vrss": "12.50",
-          "bstp_nmix_prdy_ctrt": "0.24",
+          "bstp_nmix_prpr": "5171.14",
+          "bstp_nmix_prdy_vrss": "20.66",
+          "bstp_nmix_prdy_ctrt": "0.40",
           "prdy_vrss_sign": "2",
-          "acml_vol": "54477",
-          "acml_tr_pbmn": "3636208"
+          "acml_vol": "67463",
+          "acml_tr_pbmn": "4577933"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "756.55",
-          "bstp_nmix_prdy_vrss": "9.63",
+          "bstp_nmix_prpr": "756.54",
+          "bstp_nmix_prdy_vrss": "9.62",
           "bstp_nmix_prdy_ctrt": "1.29",
           "prdy_vrss_sign": "2",
-          "acml_vol": "230140",
-          "acml_tr_pbmn": "3295827"
+          "acml_vol": "277734",
+          "acml_tr_pbmn": "4090230"
         }
       }
     }
@@ -48,15 +48,15 @@
             "checkedOn": "20261221",
             "securityGroup": "ST"
           },
-          "price": 4295,
-          "priceChange": 705,
-          "changePct": 19.64,
+          "price": 4330,
+          "priceChange": 740,
+          "changePct": 20.61,
           "open": 3865,
           "high": 4665,
           "low": 3825,
-          "volume": 30859632,
+          "volume": 34215176,
           "avgVolume20": 13654975,
-          "marketCap": 4368
+          "marketCap": 4404
         },
         "supply": {
           "code": "203650",
@@ -106,15 +106,15 @@
         "score": 40,
         "reasons": [
           {
-            "label": "초대형 거래대금 1325억",
+            "label": "초대형 거래대금 1482억",
             "score": 20
           },
           {
-            "label": "거래량 2.3배 유입",
+            "label": "거래량 2.5배 유입",
             "score": 10
           },
           {
-            "label": "+19.6% 급등",
+            "label": "+20.6% 급등",
             "score": 10
           }
         ],
@@ -132,15 +132,15 @@
             "checkedOn": "20261221",
             "securityGroup": "ST"
           },
-          "price": 16920,
-          "priceChange": 3040,
-          "changePct": 21.9,
+          "price": 16360,
+          "priceChange": 2480,
+          "changePct": 17.87,
           "open": 14770,
           "high": 17770,
           "low": 14630,
-          "volume": 3654057,
+          "volume": 4062580,
           "avgVolume20": 1395845,
-          "marketCap": 1826
+          "marketCap": 1766
         },
         "supply": {
           "code": "115440",
@@ -190,15 +190,95 @@
         "score": 30,
         "reasons": [
           {
-            "label": "대규모 거래대금 618억",
+            "label": "대규모 거래대금 665억",
             "score": 10
           },
           {
-            "label": "거래량 2.6배 유입",
+            "label": "거래량 2.9배 유입",
             "score": 10
           },
           {
-            "label": "+21.9% 급등",
+            "label": "+17.9% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "046970",
+          "name": "우리로",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261221",
+            "securityGroup": "ST"
+          },
+          "price": 8160,
+          "priceChange": 1010,
+          "changePct": 14.13,
+          "open": 7250,
+          "high": 8470,
+          "low": 7250,
+          "volume": 3983843,
+          "avgVolume20": 1214788,
+          "marketCap": 3576
+        },
+        "supply": {
+          "code": "046970",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": 2,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": 3,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261221",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261218"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 20,
+        "reasons": [
+          {
+            "label": "거래량 3.3배 유입",
+            "score": 10
+          },
+          {
+            "label": "+14.1% 급등",
             "score": 10
           }
         ],
@@ -206,7 +286,62 @@
       }
     ],
     "strongDemand": [],
-    "momentum": []
+    "momentum": [
+      {
+        "stock": {
+          "code": "046970",
+          "name": "우리로",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261221",
+            "securityGroup": "ST"
+          },
+          "price": 8160,
+          "priceChange": 1010,
+          "changePct": 14.13,
+          "open": 7250,
+          "high": 8470,
+          "low": 7250,
+          "volume": 3983843,
+          "avgVolume20": 1214788,
+          "marketCap": 3576
+        },
+        "supply": {
+          "code": "046970",
+          "instNetBuy": 0,
+          "instNetBuyAmt": 0,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": 0,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW"
+        },
+        "category": "MOMENTUM",
+        "grade": "B",
+        "score": 45,
+        "reasons": [
+          {
+            "label": "거래대금 325억 통과",
+            "score": 10
+          },
+          {
+            "label": "거래량 3.3배",
+            "score": 15
+          },
+          {
+            "label": "+14.1% 강세파동",
+            "score": 20
+          }
+        ],
+        "passedFilter": true
+      }
+    ]
   },
-  "updatedAt": "2026-12-21T01:08:24.930Z"
+  "updatedAt": "2026-12-21T01:38:26.350Z"
 }
