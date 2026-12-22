@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261222",
   "market": {
-    "kospiChange": -0.15,
-    "kosdaqChange": -0.7,
-    "kospiVolume": 6451.44,
+    "kospiChange": -1.16,
+    "kosdaqChange": -1.33,
+    "kospiVolume": 22037.53,
     "isIntraday": true,
-    "fetchedAt": "2026-12-22T00:05:06.068Z",
+    "fetchedAt": "2026-12-22T00:35:05.604Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5282.26",
-          "bstp_nmix_prdy_vrss": "-8.08",
-          "bstp_nmix_prdy_ctrt": "-0.15",
+          "bstp_nmix_prpr": "5229.15",
+          "bstp_nmix_prdy_vrss": "-61.19",
+          "bstp_nmix_prdy_ctrt": "-1.16",
           "prdy_vrss_sign": "5",
-          "acml_vol": "8184",
-          "acml_tr_pbmn": "645144"
+          "acml_vol": "31940",
+          "acml_tr_pbmn": "2203753"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "753.90",
-          "bstp_nmix_prdy_vrss": "-5.29",
-          "bstp_nmix_prdy_ctrt": "-0.70",
+          "bstp_nmix_prpr": "749.13",
+          "bstp_nmix_prdy_vrss": "-10.06",
+          "bstp_nmix_prdy_ctrt": "-1.33",
           "prdy_vrss_sign": "5",
-          "acml_vol": "42262",
-          "acml_tr_pbmn": "493440"
+          "acml_vol": "155547",
+          "acml_tr_pbmn": "1834505"
         }
       }
     }
@@ -35,9 +35,94 @@
   "signals": {
     "instBuy": [],
     "foreignBuy": [],
-    "volumeSurge": [],
+    "volumeSurge": [
+      {
+        "stock": {
+          "code": "211270",
+          "name": "AP위성",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261222",
+            "securityGroup": "ST"
+          },
+          "price": 12020,
+          "priceChange": 1610,
+          "changePct": 15.47,
+          "open": 10780,
+          "high": 12890,
+          "low": 10670,
+          "volume": 4448535,
+          "avgVolume20": 972326,
+          "marketCap": 1813
+        },
+        "supply": {
+          "code": "211270",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": -1,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": 3,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261222",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261221"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 24,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 535억",
+            "score": 10
+          },
+          {
+            "label": "거래량 4.6배 유입",
+            "score": 10
+          },
+          {
+            "label": "+15.5% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      }
+    ],
     "strongDemand": [],
     "momentum": []
   },
-  "updatedAt": "2026-12-22T00:08:47.723Z"
+  "updatedAt": "2026-12-22T00:38:37.126Z"
 }
