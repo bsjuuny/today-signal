@@ -20,6 +20,7 @@ import {
   getVolumeSurgeTop, getChangePctTop, getStockQuote, getInvestorHistory, getInstrumentInfo,
   getAvgVolume20, sleep, getLastTradingDate,
 } from '../lib/kis-api';
+import { isBeforeOpen } from '../lib/session';
 import { reconcileSupplyDemand, type NetBuyObservation } from '../lib/supply-demand';
 import {
   scoreInstBuy, scoreForeignBuy, scoreVolumeSurge, scoreStrongDemand, scoreMomentum,
@@ -160,12 +161,12 @@ async function main() {
     process.exit(1);
   }
 
-  // ── 장중 여부 판단 (KST 09:00~15:30) ──
+  // ── 장중 여부 판단 (KST 개장~15:30) ──
   const nowKST = new Date(Date.now() + 9 * 60 * 60 * 1000);
   const kstHour = nowKST.getUTCHours();
   const kstMin = nowKST.getUTCMinutes();
   const kstMinutes = kstHour * 60 + kstMin;
-  const isIntraday = kstMinutes >= 9 * 60 && kstMinutes < 15 * 60 + 30;
+  const isIntraday = !isBeforeOpen() && kstMinutes < 15 * 60 + 30;
 
   console.log(`[collect-data] 데이터 수집 시작... (${isIntraday ? '장중' : '장마감'} 모드)`);
 

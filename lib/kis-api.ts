@@ -202,9 +202,8 @@ export async function withNetworkRetry<T>(
 export function getLastTradingDate(): string {
   const d = new Date();
   const kst = new Date(d.getTime() + 9 * 60 * 60 * 1000);
-  const kstMinutes = kst.getUTCHours() * 60 + kst.getUTCMinutes();
-  // 장 시작 전(09:00 이전)에만 전일로 — 장중/장마감은 오늘 날짜 유지
-  if (kstMinutes < 9 * 60) kst.setUTCDate(kst.getUTCDate() - 1);
+  // 장 시작 전(평소 09:00, 지연 개장일은 그 시각 이전)에만 전일로 — 장중/장마감은 오늘 날짜 유지
+  if (isBeforeOpen(d)) kst.setUTCDate(kst.getUTCDate() - 1);
   // 토=6, 일=0 → 금요일로 이동
   const dow = kst.getUTCDay();
   if (dow === 0) kst.setUTCDate(kst.getUTCDate() - 2);
@@ -267,6 +266,7 @@ function requireOk(data: Record<string, unknown>, label: string): void {
 import { parseIndexQuote, type IndexQuote } from './market-data';
 import { kisInt, kisNumber, kisOptionalInt, kisRows } from './safe-io';
 import { calculateConsecutiveDays } from './supply-demand';
+import { isBeforeOpen } from './session';
 export type { IndexQuote } from './market-data';
 
 export async function getIndexQuote(code: '0001' | '1001'): Promise<IndexQuote> {

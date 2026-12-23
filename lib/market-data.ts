@@ -1,4 +1,5 @@
 import type { MarketContext } from '../types/stock';
+import { isBeforeOpen } from './session';
 
 /** Strict decimal parsing: blanks, partial numbers, NaN and Infinity are missing. */
 export function parseMarketNumber(value: unknown): number | null {
@@ -70,7 +71,7 @@ export function isMarketUsable(market: MarketContext): boolean {
 
 export function buildMarketContext(kospi: IndexQuote, kosdaq: IndexQuote, isIntraday: boolean, now = new Date()): MarketContext {
   const kst = new Date(now.getTime() + 9 * 3600000);
-  const beforeOpen = kst.getUTCHours() < 9 || [0, 6].includes(kst.getUTCDay());
+  const beforeOpen = isBeforeOpen(now) || [0, 6].includes(kst.getUTCDay());
   const issues = [...kospi.issues.map(x => `kospi:${x}`), ...kosdaq.issues.map(x => `kosdaq:${x}`)];
   if (beforeOpen) issues.push('session:current_index_unavailable');
   // The official REST schema does not declare a monetary unit. Require an
