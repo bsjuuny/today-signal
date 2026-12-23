@@ -1,12 +1,12 @@
 {
   "status": "completed",
-  "date": "20261222",
+  "date": "20261223",
   "market": {
-    "kospiChange": -2.21,
-    "kosdaqChange": -1.97,
-    "kospiVolume": 113081.25,
-    "isIntraday": false,
-    "fetchedAt": "2026-12-22T07:10:05.642Z",
+    "kospiChange": 1.29,
+    "kosdaqChange": -0.14,
+    "kospiVolume": 6413.85,
+    "isIntraday": true,
+    "fetchedAt": "2026-12-23T00:05:06.230Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5173.41",
-          "bstp_nmix_prdy_vrss": "-116.93",
-          "bstp_nmix_prdy_ctrt": "-2.21",
-          "prdy_vrss_sign": "5",
-          "acml_vol": "159477",
-          "acml_tr_pbmn": "11308125"
+          "bstp_nmix_prpr": "5240.36",
+          "bstp_nmix_prdy_vrss": "66.95",
+          "bstp_nmix_prdy_ctrt": "1.29",
+          "prdy_vrss_sign": "2",
+          "acml_vol": "9088",
+          "acml_tr_pbmn": "641385"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "744.27",
-          "bstp_nmix_prdy_vrss": "-14.92",
-          "bstp_nmix_prdy_ctrt": "-1.97",
+          "bstp_nmix_prpr": "743.23",
+          "bstp_nmix_prdy_vrss": "-1.04",
+          "bstp_nmix_prdy_ctrt": "-0.14",
           "prdy_vrss_sign": "5",
-          "acml_vol": "558153",
-          "acml_tr_pbmn": "7026772"
+          "acml_vol": "36611",
+          "acml_tr_pbmn": "462577"
         }
       }
     }
@@ -35,12 +35,90 @@
   "signals": {
     "instBuy": [],
     "foreignBuy": [],
-    "volumeSurge": [],
+    "volumeSurge": [
+      {
+        "stock": {
+          "code": "211270",
+          "name": "AP위성",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 15270,
+          "priceChange": 1740,
+          "changePct": 12.86,
+          "open": 13890,
+          "high": 15270,
+          "low": 13780,
+          "volume": 3239957,
+          "avgVolume20": 1525428,
+          "marketCap": 2303
+        },
+        "supply": {
+          "code": "211270",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": 4,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261222"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 20,
+        "reasons": [
+          {
+            "label": "거래량 2.1배 유입",
+            "score": 10
+          },
+          {
+            "label": "+12.9% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      }
+    ],
     "strongDemand": [],
     "momentum": []
   },
-  "suppressed": {
-    "reason": "시장 급락(코스피 -2.21%, 코스닥 -1.97%)"
-  },
-  "updatedAt": "2026-12-22T07:10:05.642Z"
+  "updatedAt": "2026-12-23T00:08:28.911Z"
 }
