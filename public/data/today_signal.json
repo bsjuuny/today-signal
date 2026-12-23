@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261223",
   "market": {
-    "kospiChange": 1.71,
-    "kosdaqChange": -0.09,
-    "kospiVolume": 38279.16,
+    "kospiChange": 0.95,
+    "kosdaqChange": -0.69,
+    "kospiVolume": 46738.88,
     "isIntraday": true,
-    "fetchedAt": "2026-12-23T01:05:05.882Z",
+    "fetchedAt": "2026-12-23T01:35:05.873Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5261.84",
-          "bstp_nmix_prdy_vrss": "88.43",
-          "bstp_nmix_prdy_ctrt": "1.71",
+          "bstp_nmix_prpr": "5222.63",
+          "bstp_nmix_prdy_vrss": "49.22",
+          "bstp_nmix_prdy_ctrt": "0.95",
           "prdy_vrss_sign": "2",
-          "acml_vol": "60244",
-          "acml_tr_pbmn": "3827916"
+          "acml_vol": "74013",
+          "acml_tr_pbmn": "4673888"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "743.62",
-          "bstp_nmix_prdy_vrss": "-0.65",
-          "bstp_nmix_prdy_ctrt": "-0.09",
+          "bstp_nmix_prpr": "739.13",
+          "bstp_nmix_prdy_vrss": "-5.14",
+          "bstp_nmix_prdy_ctrt": "-0.69",
           "prdy_vrss_sign": "5",
-          "acml_vol": "199320",
-          "acml_tr_pbmn": "2525685"
+          "acml_vol": "243324",
+          "acml_tr_pbmn": "3101340"
         }
       }
     }
@@ -48,15 +48,15 @@
             "checkedOn": "20261223",
             "securityGroup": "ST"
           },
-          "price": 14040,
-          "priceChange": 510,
-          "changePct": 3.77,
+          "price": 14150,
+          "priceChange": 620,
+          "changePct": 4.58,
           "open": 13890,
           "high": 15970,
           "low": 13780,
-          "volume": 7363944,
+          "volume": 7775603,
           "avgVolume20": 1525428,
-          "marketCap": 2118
+          "marketCap": 2134
         },
         "supply": {
           "code": "211270",
@@ -103,14 +103,170 @@
         },
         "category": "VOLUME_SURGE",
         "grade": "C",
-        "score": 30,
+        "score": 40,
         "reasons": [
           {
-            "label": "초대형 거래대금 1034억",
+            "label": "초대형 거래대금 1100억",
             "score": 20
           },
           {
-            "label": "거래량 4.8배 유입",
+            "label": "거래량 5배 폭발",
+            "score": 20
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "229640",
+          "name": "LS에코에너지",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 49450,
+          "priceChange": 9850,
+          "changePct": 24.87,
+          "open": 48600,
+          "high": 49650,
+          "low": 46200,
+          "volume": 739518,
+          "avgVolume20": 140068,
+          "marketCap": 15144
+        },
+        "supply": {
+          "code": "229640",
+          "instNetBuy": 0,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "ranking",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "ranking",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:amount_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261222"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 30,
+        "reasons": [
+          {
+            "label": "거래량 5배 폭발",
+            "score": 20
+          },
+          {
+            "label": "+24.9% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "046120",
+          "name": "오르비텍",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 5120,
+          "priceChange": 795,
+          "changePct": 18.38,
+          "open": 4320,
+          "high": 5620,
+          "low": 4290,
+          "volume": 6299717,
+          "avgVolume20": 821570,
+          "marketCap": 1733
+        },
+        "supply": {
+          "code": "046120",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": -3,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": -1,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261222"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 30,
+        "reasons": [
+          {
+            "label": "거래량 8배 폭발",
+            "score": 20
+          },
+          {
+            "label": "+18.4% 급등",
             "score": 10
           }
         ],
@@ -131,15 +287,15 @@
             "checkedOn": "20261223",
             "securityGroup": "ST"
           },
-          "price": 14040,
-          "priceChange": 510,
-          "changePct": 3.77,
+          "price": 14150,
+          "priceChange": 620,
+          "changePct": 4.58,
           "open": 13890,
           "high": 15970,
           "low": 13780,
-          "volume": 7363944,
+          "volume": 7775603,
           "avgVolume20": 1525428,
-          "marketCap": 2118
+          "marketCap": 2134
         },
         "supply": {
           "code": "211270",
@@ -159,21 +315,75 @@
         "score": 50,
         "reasons": [
           {
-            "label": "초대형 거래대금 1034억",
+            "label": "초대형 거래대금 1100억",
             "score": 25
           },
           {
-            "label": "거래량 4.8배",
+            "label": "거래량 5.1배",
             "score": 15
           },
           {
-            "label": "+3.8% 상승",
+            "label": "+4.6% 상승",
             "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "046120",
+          "name": "오르비텍",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 5120,
+          "priceChange": 795,
+          "changePct": 18.38,
+          "open": 4320,
+          "high": 5620,
+          "low": 4290,
+          "volume": 6299717,
+          "avgVolume20": 821570,
+          "marketCap": 1733
+        },
+        "supply": {
+          "code": "046120",
+          "instNetBuy": 0,
+          "instNetBuyAmt": 0,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": 0,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW"
+        },
+        "category": "MOMENTUM",
+        "grade": "B",
+        "score": 45,
+        "reasons": [
+          {
+            "label": "거래대금 323억 통과",
+            "score": 10
+          },
+          {
+            "label": "거래량 7.7배",
+            "score": 15
+          },
+          {
+            "label": "+18.4% 강세파동",
+            "score": 20
           }
         ],
         "passedFilter": true
       }
     ]
   },
-  "updatedAt": "2026-12-23T01:08:33.037Z"
+  "updatedAt": "2026-12-23T01:38:26.324Z"
 }
