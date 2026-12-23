@@ -212,7 +212,7 @@ export function getLastTradingDate(): string {
 }
 
 /** fetch + JSON 파싱 (오류 시 상세 메시지 포함) */
-async function fetchJson(
+export async function fetchJson(
   url: string,
   h: Record<string, string>,
   tokenRetry = true,
@@ -223,12 +223,14 @@ async function fetchJson(
     return { res, text: await res.text() };
   });
 
-  // 초당 거래건수 제한은 HTTP 500으로 주로 오지만, 응답 상태와 무관하게
-  // 오류코드로 판별한다. 대기 시간을 늘리며 최대 4회 재시도한다.
-  if (text.includes('EGW00201') && rateLimitAttempt < KIS_RATE_LIMIT_RETRY_DELAYS_MS.length) {
+  // 초당 거래건수 제한(EGW00201)과 KIS 내부 조회 오류(EGW00316, "재 조회 수행 부탁드립니다")는
+  // HTTP 500으로 주로 오지만, 응답 상태와 무관하게 오류코드로 판별한다. 대기 시간을 늘리며 최대 4회 재시도한다.
+  const retryCode = ['EGW00201', 'EGW00316'].find(code => text.includes(code));
+  if (retryCode && rateLimitAttempt < KIS_RATE_LIMIT_RETRY_DELAYS_MS.length) {
     const baseDelay = KIS_RATE_LIMIT_RETRY_DELAYS_MS[rateLimitAttempt];
     const delay = baseDelay + Math.floor(Math.random() * 250);
-    console.warn(`[KIS] 초당 호출 제한 감지 — ${delay}ms 대기 후 재시도 (${rateLimitAttempt + 1}/${KIS_RATE_LIMIT_RETRY_DELAYS_MS.length})`);
+    const reason = retryCode === 'EGW00201' ? '초당 호출 제한' : '서버 조회 오류';
+    console.warn(`[KIS] ${reason}(${retryCode}) — ${delay}ms 대기 후 재시도 (${rateLimitAttempt + 1}/${KIS_RATE_LIMIT_RETRY_DELAYS_MS.length})`);
     await sleep(delay);
     return fetchJson(url, h, tokenRetry, rateLimitAttempt + 1);
   }
