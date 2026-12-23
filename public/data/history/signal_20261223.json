@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261223",
   "market": {
-    "kospiChange": 1.12,
-    "kosdaqChange": -0.18,
-    "kospiVolume": 104808.14,
-    "isIntraday": true,
-    "fetchedAt": "2026-12-23T06:05:05.405Z",
+    "kospiChange": 0.97,
+    "kosdaqChange": -0.5,
+    "kospiVolume": 119795.24,
+    "isIntraday": false,
+    "fetchedAt": "2026-12-23T06:35:05.771Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,27 +14,1441 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5231.58",
-          "bstp_nmix_prdy_vrss": "58.17",
-          "bstp_nmix_prdy_ctrt": "1.12",
+          "bstp_nmix_prpr": "5223.44",
+          "bstp_nmix_prdy_vrss": "50.03",
+          "bstp_nmix_prdy_ctrt": "0.97",
           "prdy_vrss_sign": "2",
-          "acml_vol": "168918",
-          "acml_tr_pbmn": "10480814"
+          "acml_vol": "184027",
+          "acml_tr_pbmn": "11979524"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "742.92",
-          "bstp_nmix_prdy_vrss": "-1.35",
-          "bstp_nmix_prdy_ctrt": "-0.18",
+          "bstp_nmix_prpr": "740.53",
+          "bstp_nmix_prdy_vrss": "-3.74",
+          "bstp_nmix_prdy_ctrt": "-0.50",
           "prdy_vrss_sign": "5",
-          "acml_vol": "486776",
-          "acml_tr_pbmn": "6704385"
+          "acml_vol": "508124",
+          "acml_tr_pbmn": "7019594"
         }
       }
     }
   },
   "signals": {
-    "instBuy": [],
-    "foreignBuy": [],
+    "instBuy": [
+      {
+        "stock": {
+          "code": "005930",
+          "name": "삼성전자",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 180800,
+          "priceChange": 1900,
+          "changePct": 1.06,
+          "open": 180600,
+          "high": 185700,
+          "low": 179100,
+          "volume": 15348954,
+          "avgVolume20": 17721890,
+          "marketCap": 10570072
+        },
+        "supply": {
+          "code": "005930",
+          "instNetBuy": 1338728,
+          "instNetBuyAmt": 243055,
+          "instNetBuyEstimatedAmt": 242042.0224,
+          "instConsecutiveDays": 3,
+          "foreignNetBuy": 927146,
+          "foreignNetBuyAmt": 170852,
+          "foreignNetBuyEstimatedAmt": 167627.9968,
+          "foreignConsecutiveDays": 1,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "INST_BUY",
+        "grade": "A",
+        "score": 75,
+        "reasons": [
+          {
+            "label": "기관 강력매수 2431억",
+            "score": 30
+          },
+          {
+            "label": "기관 연속 3일 매집",
+            "score": 15
+          },
+          {
+            "label": "외국인 동반 매수 (쌍끌이)",
+            "score": 20
+          },
+          {
+            "label": "강한 종가 방어",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "010140",
+          "name": "삼성중공업",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 16130,
+          "priceChange": 70,
+          "changePct": 0.44,
+          "open": 16020,
+          "high": 16480,
+          "low": 15820,
+          "volume": 2606567,
+          "avgVolume20": 3602695,
+          "marketCap": 141944
+        },
+        "supply": {
+          "code": "010140",
+          "instNetBuy": 330985,
+          "instNetBuyAmt": 5400,
+          "instNetBuyEstimatedAmt": 5338.78805,
+          "instConsecutiveDays": 4,
+          "foreignNetBuy": 108503,
+          "foreignNetBuyAmt": 1772,
+          "foreignNetBuyEstimatedAmt": 1750.15339,
+          "foreignConsecutiveDays": 1,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "INST_BUY",
+        "grade": "A",
+        "score": 75,
+        "reasons": [
+          {
+            "label": "기관 강력매수 54억",
+            "score": 30
+          },
+          {
+            "label": "기관 연속 4일 매집",
+            "score": 15
+          },
+          {
+            "label": "외국인 동반 매수 (쌍끌이)",
+            "score": 20
+          },
+          {
+            "label": "강한 종가 방어",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "015760",
+          "name": "한국전력",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 27150,
+          "priceChange": 900,
+          "changePct": 3.43,
+          "open": 26200,
+          "high": 27150,
+          "low": 26100,
+          "volume": 1481965,
+          "avgVolume20": 1718873,
+          "marketCap": 174293
+        },
+        "supply": {
+          "code": "015760",
+          "instNetBuy": 186753,
+          "instNetBuyAmt": 4993,
+          "instNetBuyEstimatedAmt": 5070.34395,
+          "instConsecutiveDays": 3,
+          "foreignNetBuy": 52685,
+          "foreignNetBuyAmt": 1453,
+          "foreignNetBuyEstimatedAmt": 1430.39775,
+          "foreignConsecutiveDays": 1,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "INST_BUY",
+        "grade": "A",
+        "score": 75,
+        "reasons": [
+          {
+            "label": "기관 강력매수 50억",
+            "score": 30
+          },
+          {
+            "label": "기관 연속 3일 매집",
+            "score": 15
+          },
+          {
+            "label": "외국인 동반 매수 (쌍끌이)",
+            "score": 20
+          },
+          {
+            "label": "강한 종가 방어",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "047050",
+          "name": "포스코인터내셔널",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 54700,
+          "priceChange": 5450,
+          "changePct": 11.07,
+          "open": 51800,
+          "high": 55000,
+          "low": 51000,
+          "volume": 1095019,
+          "avgVolume20": 554272,
+          "marketCap": 96230
+        },
+        "supply": {
+          "code": "047050",
+          "instNetBuy": 228194,
+          "instNetBuyAmt": 12102,
+          "instNetBuyEstimatedAmt": 12482.2118,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": 60718,
+          "foreignNetBuyAmt": 3368,
+          "foreignNetBuyEstimatedAmt": 3321.2746,
+          "foreignConsecutiveDays": 2,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "INST_BUY",
+        "grade": "B",
+        "score": 60,
+        "reasons": [
+          {
+            "label": "기관 강력매수 121억",
+            "score": 30
+          },
+          {
+            "label": "외국인 동반 매수 (쌍끌이)",
+            "score": 20
+          },
+          {
+            "label": "강한 종가 방어",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "001230",
+          "name": "동국홀딩스",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 2260,
+          "priceChange": 180,
+          "changePct": 8.65,
+          "open": 2075,
+          "high": 2260,
+          "low": 2060,
+          "volume": 1211999,
+          "avgVolume20": 501730,
+          "marketCap": 3514
+        },
+        "supply": {
+          "code": "001230",
+          "instNetBuy": 234654,
+          "instNetBuyAmt": 512,
+          "instNetBuyEstimatedAmt": 530.31804,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": 173939,
+          "foreignNetBuyAmt": 377,
+          "foreignNetBuyEstimatedAmt": 393.10214,
+          "foreignConsecutiveDays": 2,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "INST_BUY",
+        "grade": "B",
+        "score": 50,
+        "reasons": [
+          {
+            "label": "기관 매수세 유입",
+            "score": 10
+          },
+          {
+            "label": "외국인 동반 매수 (쌍끌이)",
+            "score": 20
+          },
+          {
+            "label": "거래량 평균 2.4배",
+            "score": 10
+          },
+          {
+            "label": "강한 종가 방어",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "088350",
+          "name": "한화생명",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 3980,
+          "priceChange": 40,
+          "changePct": 1.02,
+          "open": 3960,
+          "high": 4015,
+          "low": 3910,
+          "volume": 1660088,
+          "avgVolume20": 2381290,
+          "marketCap": 34567
+        },
+        "supply": {
+          "code": "088350",
+          "instNetBuy": 308202,
+          "instNetBuyAmt": 1226,
+          "instNetBuyEstimatedAmt": 1226.64396,
+          "instConsecutiveDays": 6,
+          "foreignNetBuy": -97440,
+          "foreignNetBuyAmt": -384,
+          "foreignNetBuyEstimatedAmt": -387.8112,
+          "foreignConsecutiveDays": -2,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "INST_BUY",
+        "grade": "B",
+        "score": 45,
+        "reasons": [
+          {
+            "label": "기관 순매수 12억",
+            "score": 20
+          },
+          {
+            "label": "기관 연속 6일 매집",
+            "score": 15
+          },
+          {
+            "label": "강한 종가 방어",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "047040",
+          "name": "대우건설",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 11760,
+          "priceChange": 430,
+          "changePct": 3.8,
+          "open": 11280,
+          "high": 12130,
+          "low": 11280,
+          "volume": 4023754,
+          "avgVolume20": 2792724,
+          "marketCap": 48320
+        },
+        "supply": {
+          "code": "047040",
+          "instNetBuy": 168692,
+          "instNetBuyAmt": 1991,
+          "instNetBuyEstimatedAmt": 1983.81792,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": 281792,
+          "foreignNetBuyAmt": 3301,
+          "foreignNetBuyEstimatedAmt": 3313.87392,
+          "foreignConsecutiveDays": 1,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "INST_BUY",
+        "grade": "C",
+        "score": 40,
+        "reasons": [
+          {
+            "label": "기관 순매수 20억",
+            "score": 20
+          },
+          {
+            "label": "외국인 동반 매수 (쌍끌이)",
+            "score": 20
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "028670",
+          "name": "팬오션",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 5360,
+          "priceChange": 140,
+          "changePct": 2.68,
+          "open": 5270,
+          "high": 5390,
+          "low": 5240,
+          "volume": 1406259,
+          "avgVolume20": 1807349,
+          "marketCap": 28653
+        },
+        "supply": {
+          "code": "028670",
+          "instNetBuy": 172376,
+          "instNetBuyAmt": 922,
+          "instNetBuyEstimatedAmt": 923.93536,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": 173208,
+          "foreignNetBuyAmt": 926,
+          "foreignNetBuyEstimatedAmt": 928.39488,
+          "foreignConsecutiveDays": 5,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "INST_BUY",
+        "grade": "C",
+        "score": 40,
+        "reasons": [
+          {
+            "label": "기관 매수세 유입",
+            "score": 10
+          },
+          {
+            "label": "외국인 동반 매수 (쌍끌이)",
+            "score": 20
+          },
+          {
+            "label": "강한 종가 방어",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "001440",
+          "name": "대한전선",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 21000,
+          "priceChange": 400,
+          "changePct": 1.94,
+          "open": 20750,
+          "high": 21400,
+          "low": 20700,
+          "volume": 1154305,
+          "avgVolume20": 2620426,
+          "marketCap": 41158
+        },
+        "supply": {
+          "code": "001440",
+          "instNetBuy": 44350,
+          "instNetBuyAmt": 934,
+          "instNetBuyEstimatedAmt": 931.35,
+          "instConsecutiveDays": 8,
+          "foreignNetBuy": -24289,
+          "foreignNetBuyAmt": -503,
+          "foreignNetBuyEstimatedAmt": -510.069,
+          "foreignConsecutiveDays": -3,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "INST_BUY",
+        "grade": "C",
+        "score": 35,
+        "reasons": [
+          {
+            "label": "기관 매수세 유입",
+            "score": 10
+          },
+          {
+            "label": "기관 연속 8일 매집",
+            "score": 15
+          },
+          {
+            "label": "강한 종가 방어",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "006340",
+          "name": "대원전선",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 11020,
+          "priceChange": 190,
+          "changePct": 1.75,
+          "open": 10830,
+          "high": 11200,
+          "low": 10760,
+          "volume": 1058422,
+          "avgVolume20": 5220885,
+          "marketCap": 8641
+        },
+        "supply": {
+          "code": "006340",
+          "instNetBuy": 72311,
+          "instNetBuyAmt": 793,
+          "instNetBuyEstimatedAmt": 796.86722,
+          "instConsecutiveDays": 8,
+          "foreignNetBuy": -24923,
+          "foreignNetBuyAmt": -281,
+          "foreignNetBuyEstimatedAmt": -274.65146,
+          "foreignConsecutiveDays": -2,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "INST_BUY",
+        "grade": "C",
+        "score": 35,
+        "reasons": [
+          {
+            "label": "기관 매수세 유입",
+            "score": 10
+          },
+          {
+            "label": "기관 연속 8일 매집",
+            "score": 15
+          },
+          {
+            "label": "강한 종가 방어",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      }
+    ],
+    "foreignBuy": [
+      {
+        "stock": {
+          "code": "047050",
+          "name": "포스코인터내셔널",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 54700,
+          "priceChange": 5450,
+          "changePct": 11.07,
+          "open": 51800,
+          "high": 55000,
+          "low": 51000,
+          "volume": 1095019,
+          "avgVolume20": 554272,
+          "marketCap": 96230
+        },
+        "supply": {
+          "code": "047050",
+          "instNetBuy": 228194,
+          "instNetBuyAmt": 12102,
+          "instNetBuyEstimatedAmt": 12482.2118,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": 60718,
+          "foreignNetBuyAmt": 3368,
+          "foreignNetBuyEstimatedAmt": 3321.2746,
+          "foreignConsecutiveDays": 2,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "FOREIGN_BUY",
+        "grade": "B",
+        "score": 65,
+        "reasons": [
+          {
+            "label": "외국인 연속 2일 순매수",
+            "score": 15
+          },
+          {
+            "label": "외국인 순매수 34억",
+            "score": 20
+          },
+          {
+            "label": "기관 동반 매수 (쌍끌이)",
+            "score": 20
+          },
+          {
+            "label": "주가 상승 동반",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "028670",
+          "name": "팬오션",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 5360,
+          "priceChange": 140,
+          "changePct": 2.68,
+          "open": 5270,
+          "high": 5390,
+          "low": 5240,
+          "volume": 1406259,
+          "avgVolume20": 1807349,
+          "marketCap": 28653
+        },
+        "supply": {
+          "code": "028670",
+          "instNetBuy": 172376,
+          "instNetBuyAmt": 922,
+          "instNetBuyEstimatedAmt": 923.93536,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": 173208,
+          "foreignNetBuyAmt": 926,
+          "foreignNetBuyEstimatedAmt": 928.39488,
+          "foreignConsecutiveDays": 5,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "FOREIGN_BUY",
+        "grade": "B",
+        "score": 60,
+        "reasons": [
+          {
+            "label": "외국인 연속 5일 매집",
+            "score": 30
+          },
+          {
+            "label": "기관 동반 매수 (쌍끌이)",
+            "score": 20
+          },
+          {
+            "label": "주가 상승 동반",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "012030",
+          "name": "DB",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 2440,
+          "priceChange": 195,
+          "changePct": 8.69,
+          "open": 2225,
+          "high": 2500,
+          "low": 2225,
+          "volume": 3204392,
+          "avgVolume20": 3038396,
+          "marketCap": 4909
+        },
+        "supply": {
+          "code": "012030",
+          "instNetBuy": -186007,
+          "instNetBuyAmt": -428,
+          "instNetBuyEstimatedAmt": -453.85708,
+          "instConsecutiveDays": -7,
+          "foreignNetBuy": 542775,
+          "foreignNetBuyAmt": 1285,
+          "foreignNetBuyEstimatedAmt": 1324.371,
+          "foreignConsecutiveDays": 3,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "FOREIGN_BUY",
+        "grade": "B",
+        "score": 45,
+        "reasons": [
+          {
+            "label": "외국인 연속 3일 순매수",
+            "score": 15
+          },
+          {
+            "label": "외국인 순매수 13억",
+            "score": 20
+          },
+          {
+            "label": "주가 상승 동반",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "316140",
+          "name": "우리금융지주",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 30050,
+          "priceChange": 600,
+          "changePct": 2.04,
+          "open": 29400,
+          "high": 30250,
+          "low": 29350,
+          "volume": 1222748,
+          "avgVolume20": 1985388,
+          "marketCap": 221387
+        },
+        "supply": {
+          "code": "316140",
+          "instNetBuy": -123370,
+          "instNetBuyAmt": -3700,
+          "instNetBuyEstimatedAmt": -3707.2685,
+          "instConsecutiveDays": -5,
+          "foreignNetBuy": 329143,
+          "foreignNetBuyAmt": 9859,
+          "foreignNetBuyEstimatedAmt": 9890.74715,
+          "foreignConsecutiveDays": 2,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "FOREIGN_BUY",
+        "grade": "B",
+        "score": 45,
+        "reasons": [
+          {
+            "label": "외국인 연속 2일 순매수",
+            "score": 15
+          },
+          {
+            "label": "외국인 순매수 99억",
+            "score": 20
+          },
+          {
+            "label": "주가 상승 동반",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "001230",
+          "name": "동국홀딩스",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 2260,
+          "priceChange": 180,
+          "changePct": 8.65,
+          "open": 2075,
+          "high": 2260,
+          "low": 2060,
+          "volume": 1211999,
+          "avgVolume20": 501730,
+          "marketCap": 3514
+        },
+        "supply": {
+          "code": "001230",
+          "instNetBuy": 234654,
+          "instNetBuyAmt": 512,
+          "instNetBuyEstimatedAmt": 530.31804,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": 173939,
+          "foreignNetBuyAmt": 377,
+          "foreignNetBuyEstimatedAmt": 393.10214,
+          "foreignConsecutiveDays": 2,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "FOREIGN_BUY",
+        "grade": "B",
+        "score": 45,
+        "reasons": [
+          {
+            "label": "외국인 연속 2일 순매수",
+            "score": 15
+          },
+          {
+            "label": "기관 동반 매수 (쌍끌이)",
+            "score": 20
+          },
+          {
+            "label": "주가 상승 동반",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "003490",
+          "name": "대한항공",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 29800,
+          "priceChange": 0,
+          "changePct": 0,
+          "open": 29700,
+          "high": 29900,
+          "low": 29200,
+          "volume": 1631589,
+          "avgVolume20": 2171082,
+          "marketCap": 109730
+        },
+        "supply": {
+          "code": "003490",
+          "instNetBuy": -464369,
+          "instNetBuyAmt": -13696,
+          "instNetBuyEstimatedAmt": -13838.1962,
+          "instConsecutiveDays": -5,
+          "foreignNetBuy": 271681,
+          "foreignNetBuyAmt": 8034,
+          "foreignNetBuyEstimatedAmt": 8096.0938,
+          "foreignConsecutiveDays": 4,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "FOREIGN_BUY",
+        "grade": "C",
+        "score": 35,
+        "reasons": [
+          {
+            "label": "외국인 연속 4일 순매수",
+            "score": 15
+          },
+          {
+            "label": "외국인 순매수 80억",
+            "score": 20
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "480200",
+          "name": "인터엑스",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 11770,
+          "priceChange": 2710,
+          "changePct": 29.91,
+          "open": 8980,
+          "high": 11770,
+          "low": 8930,
+          "volume": 19413221,
+          "avgVolume20": 30719787,
+          "marketCap": 1643
+        },
+        "supply": {
+          "code": "480200",
+          "instNetBuy": 500,
+          "instNetBuyAmt": 1,
+          "instNetBuyEstimatedAmt": 5.885,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": 71514,
+          "foreignNetBuyAmt": 864,
+          "foreignNetBuyEstimatedAmt": 841.71978,
+          "foreignConsecutiveDays": 2,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": []
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": []
+            },
+            "issues": []
+          }
+        },
+        "category": "FOREIGN_BUY",
+        "grade": "C",
+        "score": 25,
+        "reasons": [
+          {
+            "label": "외국인 연속 2일 순매수",
+            "score": 15
+          },
+          {
+            "label": "주가 상승 동반",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "0012G0",
+          "name": "다비오",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 17730,
+          "priceChange": 900,
+          "changePct": 5.35,
+          "open": 16300,
+          "high": 19890,
+          "low": 15870,
+          "volume": 13367655,
+          "avgVolume20": 31248866,
+          "marketCap": 1490
+        },
+        "supply": {
+          "code": "0012G0",
+          "instNetBuy": 0,
+          "instNetBuyAmt": -1,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 31824,
+          "foreignNetBuyAmt": 472,
+          "foreignNetBuyEstimatedAmt": 564.23952,
+          "foreignConsecutiveDays": 2,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "indeterminate",
+              "issues": []
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": []
+            },
+            "issues": []
+          }
+        },
+        "category": "FOREIGN_BUY",
+        "grade": "C",
+        "score": 25,
+        "reasons": [
+          {
+            "label": "외국인 연속 2일 순매수",
+            "score": 15
+          },
+          {
+            "label": "주가 상승 동반",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      }
+    ],
     "volumeSurge": [
       {
         "stock": {
@@ -48,57 +1462,45 @@
             "checkedOn": "20261223",
             "securityGroup": "ST"
           },
-          "price": 7460,
-          "priceChange": 1590,
-          "changePct": 27.09,
+          "price": 7360,
+          "priceChange": 1490,
+          "changePct": 25.38,
           "open": 5910,
           "high": 7600,
           "low": 5870,
-          "volume": 18291215,
+          "volume": 19444690,
           "avgVolume20": 1065505,
-          "marketCap": 8051
+          "marketCap": 7943
         },
         "supply": {
           "code": "038500",
-          "instNetBuy": null,
-          "instNetBuyAmt": null,
-          "instNetBuyEstimatedAmt": null,
-          "instConsecutiveDays": -1,
-          "foreignNetBuy": null,
-          "foreignNetBuyAmt": null,
-          "foreignNetBuyEstimatedAmt": null,
-          "foreignConsecutiveDays": -3,
+          "instNetBuy": 21898,
+          "instNetBuyAmt": 144,
+          "instNetBuyEstimatedAmt": 161.16928,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": -1312648,
+          "foreignNetBuyAmt": -9149,
+          "foreignNetBuyEstimatedAmt": -9661.08928,
+          "foreignConsecutiveDays": -4,
           "foreignHoldPct": 0,
           "netBuyAmtUnit": "MILLION_KRW",
           "quality": {
             "expectedDate": "20261223",
             "inst": {
-              "observationDate": null,
-              "quantitySource": "missing",
-              "amountSource": "missing",
-              "direction": "indeterminate",
-              "issues": [
-                "inst:quantity_missing",
-                "inst:amount_missing"
-              ]
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": []
             },
             "foreign": {
-              "observationDate": null,
-              "quantitySource": "missing",
-              "amountSource": "missing",
-              "direction": "indeterminate",
-              "issues": [
-                "foreign:quantity_missing",
-                "foreign:amount_missing"
-              ]
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": []
             },
-            "issues": [
-              "inst:quantity_missing",
-              "inst:amount_missing",
-              "foreign:quantity_missing",
-              "foreign:amount_missing",
-              "history_date_mismatch:20261222"
-            ]
+            "issues": []
           }
         },
         "category": "VOLUME_SURGE",
@@ -106,15 +1508,15 @@
         "score": 50,
         "reasons": [
           {
-            "label": "초대형 거래대금 1365억",
+            "label": "초대형 거래대금 1431억",
             "score": 20
           },
           {
-            "label": "거래량 17배 폭발",
+            "label": "거래량 18배 폭발",
             "score": 20
           },
           {
-            "label": "+27.1% 급등",
+            "label": "+25.4% 급등",
             "score": 10
           }
         ],
@@ -132,15 +1534,15 @@
             "checkedOn": "20261223",
             "securityGroup": "ST"
           },
-          "price": 56000,
-          "priceChange": 4100,
-          "changePct": 7.9,
+          "price": 55900,
+          "priceChange": 4000,
+          "changePct": 7.71,
           "open": 51600,
           "high": 57700,
           "low": 51600,
-          "volume": 5512339,
+          "volume": 5917340,
           "avgVolume20": 2381877,
-          "marketCap": 358714
+          "marketCap": 358074
         },
         "supply": {
           "code": "034020",
@@ -150,7 +1552,7 @@
           "instConsecutiveDays": 0,
           "foreignNetBuy": -650,
           "foreignNetBuyAmt": null,
-          "foreignNetBuyEstimatedAmt": -36.4,
+          "foreignNetBuyEstimatedAmt": -36.335,
           "foreignConsecutiveDays": -3,
           "foreignHoldPct": 0,
           "netBuyAmtUnit": "MILLION_KRW",
@@ -186,15 +1588,15 @@
         "score": 40,
         "reasons": [
           {
-            "label": "초대형 거래대금 3087억",
+            "label": "초대형 거래대금 3308억",
             "score": 20
           },
           {
-            "label": "거래량 2.3배 유입",
+            "label": "거래량 2.5배 유입",
             "score": 10
           },
           {
-            "label": "+7.9% 급등",
+            "label": "+7.7% 급등",
             "score": 10
           }
         ],
@@ -218,46 +1620,45 @@
           "open": 48600,
           "high": 51400,
           "low": 46200,
-          "volume": 1370029,
+          "volume": 1373887,
           "avgVolume20": 140068,
           "marketCap": 15741
         },
         "supply": {
           "code": "229640",
-          "instNetBuy": 0,
-          "instNetBuyAmt": null,
-          "instNetBuyEstimatedAmt": 0,
-          "instConsecutiveDays": 0,
-          "foreignNetBuy": 0,
-          "foreignNetBuyAmt": null,
-          "foreignNetBuyEstimatedAmt": 0,
-          "foreignConsecutiveDays": 0,
+          "instNetBuy": 2935,
+          "instNetBuyAmt": 142,
+          "instNetBuyEstimatedAmt": 150.859,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": -183991,
+          "foreignNetBuyAmt": -8828,
+          "foreignNetBuyEstimatedAmt": -9457.1374,
+          "foreignConsecutiveDays": -3,
           "foreignHoldPct": 0,
           "netBuyAmtUnit": "MILLION_KRW",
           "quality": {
             "expectedDate": "20261223",
             "inst": {
               "observationDate": "20261223",
-              "quantitySource": "ranking",
-              "amountSource": "missing",
-              "direction": "indeterminate",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
               "issues": [
-                "inst:amount_missing"
+                "inst:ranking_partial_fallback_history"
               ]
             },
             "foreign": {
               "observationDate": "20261223",
-              "quantitySource": "ranking",
-              "amountSource": "missing",
-              "direction": "indeterminate",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
               "issues": [
-                "foreign:amount_missing"
+                "foreign:ranking_partial_fallback_history"
               ]
             },
             "issues": [
-              "inst:amount_missing",
-              "foreign:amount_missing",
-              "history_date_mismatch:20261222"
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
             ]
           }
         },
@@ -266,7 +1667,7 @@
         "score": 40,
         "reasons": [
           {
-            "label": "대규모 거래대금 704억",
+            "label": "대규모 거래대금 706억",
             "score": 10
           },
           {
@@ -275,90 +1676,6 @@
           },
           {
             "label": "+29.8% 급등",
-            "score": 10
-          }
-        ],
-        "passedFilter": true
-      },
-      {
-        "stock": {
-          "code": "027360",
-          "name": "아주IB투자",
-          "market": "KOSDAQ",
-          "instrumentType": "STOCK",
-          "classification": {
-            "source": "KIS:CTPF1002R",
-            "version": 1,
-            "checkedOn": "20261223",
-            "securityGroup": "ST"
-          },
-          "price": 4155,
-          "priceChange": 230,
-          "changePct": 5.86,
-          "open": 4050,
-          "high": 4465,
-          "low": 3945,
-          "volume": 16280477,
-          "avgVolume20": 7490072,
-          "marketCap": 5034
-        },
-        "supply": {
-          "code": "027360",
-          "instNetBuy": null,
-          "instNetBuyAmt": null,
-          "instNetBuyEstimatedAmt": null,
-          "instConsecutiveDays": -1,
-          "foreignNetBuy": null,
-          "foreignNetBuyAmt": null,
-          "foreignNetBuyEstimatedAmt": null,
-          "foreignConsecutiveDays": -1,
-          "foreignHoldPct": 0,
-          "netBuyAmtUnit": "MILLION_KRW",
-          "quality": {
-            "expectedDate": "20261223",
-            "inst": {
-              "observationDate": null,
-              "quantitySource": "missing",
-              "amountSource": "missing",
-              "direction": "indeterminate",
-              "issues": [
-                "inst:quantity_missing",
-                "inst:amount_missing"
-              ]
-            },
-            "foreign": {
-              "observationDate": null,
-              "quantitySource": "missing",
-              "amountSource": "missing",
-              "direction": "indeterminate",
-              "issues": [
-                "foreign:quantity_missing",
-                "foreign:amount_missing"
-              ]
-            },
-            "issues": [
-              "inst:quantity_missing",
-              "inst:amount_missing",
-              "foreign:quantity_missing",
-              "foreign:amount_missing",
-              "history_date_mismatch:20261222"
-            ]
-          }
-        },
-        "category": "VOLUME_SURGE",
-        "grade": "C",
-        "score": 30,
-        "reasons": [
-          {
-            "label": "대규모 거래대금 676억",
-            "score": 10
-          },
-          {
-            "label": "거래량 2.2배 유입",
-            "score": 10
-          },
-          {
-            "label": "+5.9% 급등",
             "score": 10
           }
         ],
@@ -376,15 +1693,15 @@
             "checkedOn": "20261223",
             "securityGroup": "ST"
           },
-          "price": 3915,
-          "priceChange": 205,
-          "changePct": 5.53,
+          "price": 3925,
+          "priceChange": 215,
+          "changePct": 5.8,
           "open": 3695,
           "high": 3960,
           "low": 3695,
-          "volume": 12163805,
+          "volume": 12732219,
           "avgVolume20": 4610054,
-          "marketCap": 40178
+          "marketCap": 40280
         },
         "supply": {
           "code": "018880",
@@ -394,7 +1711,7 @@
           "instConsecutiveDays": 0,
           "foreignNetBuy": -528,
           "foreignNetBuyAmt": null,
-          "foreignNetBuyEstimatedAmt": -2.06712,
+          "foreignNetBuyEstimatedAmt": -2.0724,
           "foreignConsecutiveDays": -1,
           "foreignHoldPct": 0,
           "netBuyAmtUnit": "MILLION_KRW",
@@ -430,19 +1747,170 @@
         "score": 20,
         "reasons": [
           {
-            "label": "거래량 2.6배 유입",
+            "label": "거래량 2.8배 유입",
             "score": 10
           },
           {
-            "label": "+5.5% 급등",
+            "label": "+5.8% 급등",
             "score": 10
           }
         ],
         "passedFilter": true
       }
     ],
-    "strongDemand": [],
+    "strongDemand": [
+      {
+        "stock": {
+          "code": "005930",
+          "name": "삼성전자",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 180800,
+          "priceChange": 1900,
+          "changePct": 1.06,
+          "open": 180600,
+          "high": 185700,
+          "low": 179100,
+          "volume": 15348954,
+          "avgVolume20": 17721890,
+          "marketCap": 10570072
+        },
+        "supply": {
+          "code": "005930",
+          "instNetBuy": 1338728,
+          "instNetBuyAmt": 243055,
+          "instNetBuyEstimatedAmt": 242042.0224,
+          "instConsecutiveDays": 3,
+          "foreignNetBuy": 927146,
+          "foreignNetBuyAmt": 170852,
+          "foreignNetBuyEstimatedAmt": 167627.9968,
+          "foreignConsecutiveDays": 1,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "STRONG_DEMAND",
+        "grade": "B",
+        "score": 55,
+        "reasons": [
+          {
+            "label": "강력 쌍끌이 (기관 2431억, 외인 1709억)",
+            "score": 40
+          },
+          {
+            "label": "풍부한 거래대금 27751억",
+            "score": 15
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "047050",
+          "name": "포스코인터내셔널",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261223",
+            "securityGroup": "ST"
+          },
+          "price": 54700,
+          "priceChange": 5450,
+          "changePct": 11.07,
+          "open": 51800,
+          "high": 55000,
+          "low": 51000,
+          "volume": 1095019,
+          "avgVolume20": 554272,
+          "marketCap": 96230
+        },
+        "supply": {
+          "code": "047050",
+          "instNetBuy": 228194,
+          "instNetBuyAmt": 12102,
+          "instNetBuyEstimatedAmt": 12482.2118,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": 60718,
+          "foreignNetBuyAmt": 3368,
+          "foreignNetBuyEstimatedAmt": 3321.2746,
+          "foreignConsecutiveDays": 2,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261223",
+            "inst": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "inst:ranking_partial_fallback_history"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261223",
+              "quantitySource": "history",
+              "amountSource": "history",
+              "direction": "consistent",
+              "issues": [
+                "foreign:ranking_partial_fallback_history"
+              ]
+            },
+            "issues": [
+              "inst:ranking_partial_fallback_history",
+              "foreign:ranking_partial_fallback_history"
+            ]
+          }
+        },
+        "category": "STRONG_DEMAND",
+        "grade": "B",
+        "score": 55,
+        "reasons": [
+          {
+            "label": "강력 쌍끌이 (기관 121억, 외인 34억)",
+            "score": 40
+          },
+          {
+            "label": "풍부한 거래대금 599억",
+            "score": 15
+          }
+        ],
+        "passedFilter": true
+      }
+    ],
     "momentum": []
   },
-  "updatedAt": "2026-12-23T06:08:22.525Z"
+  "updatedAt": "2026-12-23T06:38:22.891Z"
 }
