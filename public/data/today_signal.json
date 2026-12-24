@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261224",
   "market": {
-    "kospiChange": 0.3,
-    "kosdaqChange": -0.09,
-    "kospiVolume": 29586.67,
+    "kospiChange": 0.98,
+    "kosdaqChange": -0.05,
+    "kospiVolume": 37358.55,
     "isIntraday": true,
-    "fetchedAt": "2026-12-24T01:05:06.328Z",
+    "fetchedAt": "2026-12-24T01:35:05.534Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5239.15",
-          "bstp_nmix_prdy_vrss": "15.71",
-          "bstp_nmix_prdy_ctrt": "0.30",
+          "bstp_nmix_prpr": "5274.88",
+          "bstp_nmix_prdy_vrss": "51.44",
+          "bstp_nmix_prdy_ctrt": "0.98",
           "prdy_vrss_sign": "2",
-          "acml_vol": "52970",
-          "acml_tr_pbmn": "2958667"
+          "acml_vol": "64071",
+          "acml_tr_pbmn": "3735855"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "739.84",
-          "bstp_nmix_prdy_vrss": "-0.69",
-          "bstp_nmix_prdy_ctrt": "-0.09",
+          "bstp_nmix_prpr": "740.14",
+          "bstp_nmix_prdy_vrss": "-0.39",
+          "bstp_nmix_prdy_ctrt": "-0.05",
           "prdy_vrss_sign": "5",
-          "acml_vol": "188753",
-          "acml_tr_pbmn": "2571987"
+          "acml_vol": "228041",
+          "acml_tr_pbmn": "3126321"
         }
       }
     }
@@ -48,15 +48,15 @@
             "checkedOn": "20261224",
             "securityGroup": "ST"
           },
-          "price": 19900,
-          "priceChange": 3690,
-          "changePct": 22.76,
+          "price": 19880,
+          "priceChange": 3670,
+          "changePct": 22.64,
           "open": 18970,
           "high": 20500,
           "low": 18340,
-          "volume": 3281163,
+          "volume": 3703903,
           "avgVolume20": 238992,
-          "marketCap": 6709
+          "marketCap": 6702
         },
         "supply": {
           "code": "090460",
@@ -102,15 +102,15 @@
         "score": 40,
         "reasons": [
           {
-            "label": "대규모 거래대금 653억",
+            "label": "대규모 거래대금 736억",
             "score": 10
           },
           {
-            "label": "거래량 14배 폭발",
+            "label": "거래량 15배 폭발",
             "score": 20
           },
           {
-            "label": "+22.8% 급등",
+            "label": "+22.6% 급등",
             "score": 10
           }
         ],
@@ -128,15 +128,15 @@
             "checkedOn": "20261224",
             "securityGroup": "ST"
           },
-          "price": 4800,
-          "priceChange": 680,
-          "changePct": 16.5,
+          "price": 4815,
+          "priceChange": 695,
+          "changePct": 16.87,
           "open": 4330,
-          "high": 4915,
+          "high": 4990,
           "low": 4320,
-          "volume": 24436720,
+          "volume": 31004220,
           "avgVolume20": 8336326,
-          "marketCap": 5815
+          "marketCap": 5833
         },
         "supply": {
           "code": "027360",
@@ -186,15 +186,99 @@
         "score": 40,
         "reasons": [
           {
-            "label": "초대형 거래대금 1173억",
+            "label": "초대형 거래대금 1493억",
             "score": 20
           },
           {
-            "label": "거래량 2.9배 유입",
+            "label": "거래량 3.7배 유입",
             "score": 10
           },
           {
-            "label": "+16.5% 급등",
+            "label": "+16.9% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "126640",
+          "name": "화신정공",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261224",
+            "securityGroup": "ST"
+          },
+          "price": 4485,
+          "priceChange": 620,
+          "changePct": 16.04,
+          "open": 3890,
+          "high": 4550,
+          "low": 3845,
+          "volume": 13991893,
+          "avgVolume20": 5912524,
+          "marketCap": 1572
+        },
+        "supply": {
+          "code": "126640",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": 1,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261224",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261223"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 30,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 628억",
+            "score": 10
+          },
+          {
+            "label": "거래량 2.4배 유입",
+            "score": 10
+          },
+          {
+            "label": "+16.0% 급등",
             "score": 10
           }
         ],
@@ -204,5 +288,5 @@
     "strongDemand": [],
     "momentum": []
   },
-  "updatedAt": "2026-12-24T01:08:28.807Z"
+  "updatedAt": "2026-12-24T01:38:24.954Z"
 }
