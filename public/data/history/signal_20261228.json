@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261228",
   "market": {
-    "kospiChange": -1.39,
-    "kosdaqChange": -1.49,
-    "kospiVolume": 5375,
+    "kospiChange": -1.09,
+    "kosdaqChange": 0.56,
+    "kospiVolume": 17823.94,
     "isIntraday": true,
-    "fetchedAt": "2026-12-28T00:05:06.331Z",
+    "fetchedAt": "2026-12-28T00:35:05.728Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5173.48",
-          "bstp_nmix_prdy_vrss": "-72.95",
-          "bstp_nmix_prdy_ctrt": "-1.39",
+          "bstp_nmix_prpr": "5189.47",
+          "bstp_nmix_prdy_vrss": "-56.96",
+          "bstp_nmix_prdy_ctrt": "-1.09",
           "prdy_vrss_sign": "5",
-          "acml_vol": "9432",
-          "acml_tr_pbmn": "537500"
+          "acml_vol": "34404",
+          "acml_tr_pbmn": "1782394"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "726.26",
-          "bstp_nmix_prdy_vrss": "-10.97",
-          "bstp_nmix_prdy_ctrt": "-1.49",
-          "prdy_vrss_sign": "5",
-          "acml_vol": "27613",
-          "acml_tr_pbmn": "380941"
+          "bstp_nmix_prpr": "741.33",
+          "bstp_nmix_prdy_vrss": "4.10",
+          "bstp_nmix_prdy_ctrt": "0.56",
+          "prdy_vrss_sign": "2",
+          "acml_vol": "108866",
+          "acml_tr_pbmn": "1602447"
         }
       }
     }
@@ -35,9 +35,90 @@
   "signals": {
     "instBuy": [],
     "foreignBuy": [],
-    "volumeSurge": [],
+    "volumeSurge": [
+      {
+        "stock": {
+          "code": "229640",
+          "name": "LS에코에너지",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261228",
+            "securityGroup": "ST"
+          },
+          "price": 52500,
+          "priceChange": 7500,
+          "changePct": 16.67,
+          "open": 50100,
+          "high": 54100,
+          "low": 50100,
+          "volume": 1064747,
+          "avgVolume20": 237392,
+          "marketCap": 16078
+        },
+        "supply": {
+          "code": "229640",
+          "instNetBuy": 0,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261228",
+            "inst": {
+              "observationDate": "20261228",
+              "quantitySource": "ranking",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261228",
+              "quantitySource": "ranking",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:amount_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261224"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 24,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 559억",
+            "score": 10
+          },
+          {
+            "label": "거래량 4.5배 유입",
+            "score": 10
+          },
+          {
+            "label": "+16.7% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      }
+    ],
     "strongDemand": [],
     "momentum": []
   },
-  "updatedAt": "2026-12-28T00:08:25.687Z"
+  "updatedAt": "2026-12-28T00:38:23.973Z"
 }
