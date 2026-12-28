@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261228",
   "market": {
-    "kospiChange": -1.09,
-    "kosdaqChange": 0.56,
-    "kospiVolume": 17823.94,
+    "kospiChange": -0.23,
+    "kosdaqChange": 0.76,
+    "kospiVolume": 27834.43,
     "isIntraday": true,
-    "fetchedAt": "2026-12-28T00:35:05.728Z",
+    "fetchedAt": "2026-12-28T01:05:05.989Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5189.47",
-          "bstp_nmix_prdy_vrss": "-56.96",
-          "bstp_nmix_prdy_ctrt": "-1.09",
+          "bstp_nmix_prpr": "5234.55",
+          "bstp_nmix_prdy_vrss": "-11.88",
+          "bstp_nmix_prdy_ctrt": "-0.23",
           "prdy_vrss_sign": "5",
-          "acml_vol": "34404",
-          "acml_tr_pbmn": "1782394"
+          "acml_vol": "50671",
+          "acml_tr_pbmn": "2783443"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "741.33",
-          "bstp_nmix_prdy_vrss": "4.10",
-          "bstp_nmix_prdy_ctrt": "0.56",
+          "bstp_nmix_prpr": "742.83",
+          "bstp_nmix_prdy_vrss": "5.60",
+          "bstp_nmix_prdy_ctrt": "0.76",
           "prdy_vrss_sign": "2",
-          "acml_vol": "108866",
-          "acml_tr_pbmn": "1602447"
+          "acml_vol": "155681",
+          "acml_tr_pbmn": "2359634"
         }
       }
     }
@@ -48,15 +48,15 @@
             "checkedOn": "20261228",
             "securityGroup": "ST"
           },
-          "price": 52500,
-          "priceChange": 7500,
-          "changePct": 16.67,
+          "price": 51500,
+          "priceChange": 6500,
+          "changePct": 14.44,
           "open": 50100,
           "high": 54100,
           "low": 50100,
-          "volume": 1064747,
+          "volume": 1302615,
           "avgVolume20": 237392,
-          "marketCap": 16078
+          "marketCap": 15772
         },
         "supply": {
           "code": "229640",
@@ -99,18 +99,102 @@
         },
         "category": "VOLUME_SURGE",
         "grade": "C",
-        "score": 24,
+        "score": 40,
         "reasons": [
           {
-            "label": "대규모 거래대금 559억",
+            "label": "대규모 거래대금 671억",
             "score": 10
           },
           {
-            "label": "거래량 4.5배 유입",
+            "label": "거래량 5배 폭발",
+            "score": 20
+          },
+          {
+            "label": "+14.4% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "060720",
+          "name": "KH바텍",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261228",
+            "securityGroup": "ST"
+          },
+          "price": 19270,
+          "priceChange": 3000,
+          "changePct": 18.44,
+          "open": 16440,
+          "high": 19860,
+          "low": 16150,
+          "volume": 5041287,
+          "avgVolume20": 2310581,
+          "marketCap": 4563
+        },
+        "supply": {
+          "code": "060720",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": 1,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": 1,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261228",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261224"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 30,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 971억",
             "score": 10
           },
           {
-            "label": "+16.7% 급등",
+            "label": "거래량 2.2배 유입",
+            "score": 10
+          },
+          {
+            "label": "+18.4% 급등",
             "score": 10
           }
         ],
@@ -120,5 +204,5 @@
     "strongDemand": [],
     "momentum": []
   },
-  "updatedAt": "2026-12-28T00:38:23.973Z"
+  "updatedAt": "2026-12-28T01:08:23.136Z"
 }
