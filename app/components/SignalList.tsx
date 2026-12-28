@@ -6,7 +6,7 @@ interface Props {
   emptyMessage?: string;
 }
 
-export default function SignalList({ signals, emptyMessage = '오늘은 추천 종목이 없습니다' }: Props) {
+export default function SignalList({ signals, emptyMessage = '오늘은 관찰 신호가 없습니다' }: Props) {
   if (signals.length === 0) {
     return (
       <div className="rounded-2xl bg-zinc-900 border border-zinc-800 p-12 text-center">

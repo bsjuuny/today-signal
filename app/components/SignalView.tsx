@@ -15,9 +15,9 @@ interface Props {
 
 const EMPTY_MSG: Record<TabKey, string> = {
   strongDemand: '오늘은 강한 수급 종목이 없습니다',
-  instBuy: '오늘은 기관 순매수 추천 종목이 없습니다',
-  foreignBuy: '오늘은 외국인 매집 추천 종목이 없습니다',
-  volumeSurge: '오늘은 거래량 급등 추천 종목이 없습니다',
+  instBuy: '오늘은 기관 순매수 관찰 신호가 없습니다',
+  foreignBuy: '오늘은 외국인 매집 관찰 신호가 없습니다',
+  volumeSurge: '오늘은 거래량 급등 관찰 신호가 없습니다',
 };
 
 export default function SignalView({ data }: Props) {
