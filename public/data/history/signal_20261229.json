@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261229",
   "market": {
-    "kospiChange": 1.2,
-    "kosdaqChange": 1.4,
-    "kospiVolume": 47248.68,
+    "kospiChange": 1.1,
+    "kosdaqChange": 1.41,
+    "kospiVolume": 54434.86,
     "isIntraday": true,
-    "fetchedAt": "2026-12-29T01:35:06.435Z",
+    "fetchedAt": "2026-12-29T02:12:06.371Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5200.70",
-          "bstp_nmix_prdy_vrss": "61.61",
-          "bstp_nmix_prdy_ctrt": "1.20",
+          "bstp_nmix_prpr": "5195.75",
+          "bstp_nmix_prdy_vrss": "56.66",
+          "bstp_nmix_prdy_ctrt": "1.10",
           "prdy_vrss_sign": "2",
-          "acml_vol": "68762",
-          "acml_tr_pbmn": "4724868"
+          "acml_vol": "79559",
+          "acml_tr_pbmn": "5443486"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "748.04",
-          "bstp_nmix_prdy_vrss": "10.34",
-          "bstp_nmix_prdy_ctrt": "1.40",
+          "bstp_nmix_prpr": "748.10",
+          "bstp_nmix_prdy_vrss": "10.40",
+          "bstp_nmix_prdy_ctrt": "1.41",
           "prdy_vrss_sign": "2",
-          "acml_vol": "229344",
-          "acml_tr_pbmn": "3968414"
+          "acml_vol": "268241",
+          "acml_tr_pbmn": "4559576"
         }
       }
     }
@@ -35,9 +35,225 @@
   "signals": {
     "instBuy": [],
     "foreignBuy": [],
-    "volumeSurge": [],
+    "volumeSurge": [
+      {
+        "stock": {
+          "code": "060720",
+          "name": "KH바텍",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261229",
+            "securityGroup": "ST"
+          },
+          "price": 20750,
+          "priceChange": 2020,
+          "changePct": 10.78,
+          "open": 18500,
+          "high": 21400,
+          "low": 18260,
+          "volume": 8011047,
+          "avgVolume20": 2642152,
+          "marketCap": 4913
+        },
+        "supply": {
+          "code": "060720",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": -1,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": -1,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261229",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261228"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 40,
+        "reasons": [
+          {
+            "label": "초대형 거래대금 1662억",
+            "score": 20
+          },
+          {
+            "label": "거래량 3.0배 유입",
+            "score": 10
+          },
+          {
+            "label": "+10.8% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "229640",
+          "name": "LS에코에너지",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261229",
+            "securityGroup": "ST"
+          },
+          "price": 58500,
+          "priceChange": 3700,
+          "changePct": 6.75,
+          "open": 60100,
+          "high": 61000,
+          "low": 56200,
+          "volume": 783699,
+          "avgVolume20": 382798,
+          "marketCap": 17916
+        },
+        "supply": {
+          "code": "229640",
+          "instNetBuy": 0,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261229",
+            "inst": {
+              "observationDate": "20261229",
+              "quantitySource": "ranking",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261229",
+              "quantitySource": "ranking",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:amount_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261228"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 20,
+        "reasons": [
+          {
+            "label": "거래량 2.0배 유입",
+            "score": 10
+          },
+          {
+            "label": "+6.8% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      }
+    ],
     "strongDemand": [],
-    "momentum": []
+    "momentum": [
+      {
+        "stock": {
+          "code": "060720",
+          "name": "KH바텍",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261229",
+            "securityGroup": "ST"
+          },
+          "price": 20750,
+          "priceChange": 2020,
+          "changePct": 10.78,
+          "open": 18500,
+          "high": 21400,
+          "low": 18260,
+          "volume": 8011047,
+          "avgVolume20": 2642152,
+          "marketCap": 4913
+        },
+        "supply": {
+          "code": "060720",
+          "instNetBuy": 0,
+          "instNetBuyAmt": 0,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": 0,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW"
+        },
+        "category": "MOMENTUM",
+        "grade": "B",
+        "score": 60,
+        "reasons": [
+          {
+            "label": "초대형 거래대금 1662억",
+            "score": 25
+          },
+          {
+            "label": "거래량 3.0배",
+            "score": 15
+          },
+          {
+            "label": "+10.8% 강세파동",
+            "score": 20
+          }
+        ],
+        "passedFilter": true
+      }
+    ]
   },
-  "updatedAt": "2026-12-29T01:38:20.280Z"
+  "updatedAt": "2026-12-29T02:15:24.746Z"
 }
