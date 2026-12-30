@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261230",
   "market": {
-    "kospiChange": -1.31,
-    "kosdaqChange": 1.06,
-    "kospiVolume": 37846.06,
+    "kospiChange": -1.55,
+    "kosdaqChange": 0.99,
+    "kospiVolume": 43447.44,
     "isIntraday": true,
-    "fetchedAt": "2026-12-30T01:35:06.374Z",
+    "fetchedAt": "2026-12-30T02:05:06.324Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5169.91",
-          "bstp_nmix_prdy_vrss": "-68.53",
-          "bstp_nmix_prdy_ctrt": "-1.31",
+          "bstp_nmix_prpr": "5157.26",
+          "bstp_nmix_prdy_vrss": "-81.18",
+          "bstp_nmix_prdy_ctrt": "-1.55",
           "prdy_vrss_sign": "5",
-          "acml_vol": "59687",
-          "acml_tr_pbmn": "3784606"
+          "acml_vol": "69725",
+          "acml_tr_pbmn": "4344744"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "769.89",
-          "bstp_nmix_prdy_vrss": "8.09",
-          "bstp_nmix_prdy_ctrt": "1.06",
+          "bstp_nmix_prpr": "769.34",
+          "bstp_nmix_prdy_vrss": "7.54",
+          "bstp_nmix_prdy_ctrt": "0.99",
           "prdy_vrss_sign": "2",
-          "acml_vol": "240053",
-          "acml_tr_pbmn": "3970428"
+          "acml_vol": "272439",
+          "acml_tr_pbmn": "4431193"
         }
       }
     }
@@ -35,166 +35,12 @@
   "signals": {
     "instBuy": [],
     "foreignBuy": [],
-    "volumeSurge": [
-      {
-        "stock": {
-          "code": "450080",
-          "name": "에코프로머티",
-          "market": "KOSPI",
-          "instrumentType": "STOCK",
-          "classification": {
-            "source": "KIS:CTPF1002R",
-            "version": 1,
-            "checkedOn": "20261230",
-            "securityGroup": "ST"
-          },
-          "price": 40050,
-          "priceChange": 6400,
-          "changePct": 19.02,
-          "open": 33400,
-          "high": 40250,
-          "low": 33300,
-          "volume": 1630785,
-          "avgVolume20": 232385,
-          "marketCap": 28361
-        },
-        "supply": {
-          "code": "450080",
-          "instNetBuy": 0,
-          "instNetBuyAmt": null,
-          "instNetBuyEstimatedAmt": 0,
-          "instConsecutiveDays": 0,
-          "foreignNetBuy": 0,
-          "foreignNetBuyAmt": null,
-          "foreignNetBuyEstimatedAmt": 0,
-          "foreignConsecutiveDays": 0,
-          "foreignHoldPct": 0,
-          "netBuyAmtUnit": "MILLION_KRW",
-          "quality": {
-            "expectedDate": "20261230",
-            "inst": {
-              "observationDate": "20261230",
-              "quantitySource": "ranking",
-              "amountSource": "missing",
-              "direction": "indeterminate",
-              "issues": [
-                "inst:amount_missing"
-              ]
-            },
-            "foreign": {
-              "observationDate": "20261230",
-              "quantitySource": "ranking",
-              "amountSource": "missing",
-              "direction": "indeterminate",
-              "issues": [
-                "foreign:amount_missing"
-              ]
-            },
-            "issues": [
-              "inst:amount_missing",
-              "foreign:amount_missing",
-              "history_date_mismatch:20261229"
-            ]
-          }
-        },
-        "category": "VOLUME_SURGE",
-        "grade": "C",
-        "score": 32,
-        "reasons": [
-          {
-            "label": "대규모 거래대금 653억",
-            "score": 10
-          },
-          {
-            "label": "거래량 7배 폭발",
-            "score": 20
-          },
-          {
-            "label": "+19.0% 급등",
-            "score": 10
-          }
-        ],
-        "passedFilter": true
-      },
-      {
-        "stock": {
-          "code": "322000",
-          "name": "HD현대에너지솔루션",
-          "market": "KOSPI",
-          "instrumentType": "STOCK",
-          "classification": {
-            "source": "KIS:CTPF1002R",
-            "version": 1,
-            "checkedOn": "20261230",
-            "securityGroup": "ST"
-          },
-          "price": 110100,
-          "priceChange": 900,
-          "changePct": 0.82,
-          "open": 108800,
-          "high": 117100,
-          "low": 107000,
-          "volume": 505227,
-          "avgVolume20": 199524,
-          "marketCap": 12331
-        },
-        "supply": {
-          "code": "322000",
-          "instNetBuy": 0,
-          "instNetBuyAmt": null,
-          "instNetBuyEstimatedAmt": 0,
-          "instConsecutiveDays": 0,
-          "foreignNetBuy": 0,
-          "foreignNetBuyAmt": null,
-          "foreignNetBuyEstimatedAmt": 0,
-          "foreignConsecutiveDays": 0,
-          "foreignHoldPct": 0,
-          "netBuyAmtUnit": "MILLION_KRW",
-          "quality": {
-            "expectedDate": "20261230",
-            "inst": {
-              "observationDate": "20261230",
-              "quantitySource": "ranking",
-              "amountSource": "missing",
-              "direction": "indeterminate",
-              "issues": [
-                "inst:amount_missing"
-              ]
-            },
-            "foreign": {
-              "observationDate": "20261230",
-              "quantitySource": "ranking",
-              "amountSource": "missing",
-              "direction": "indeterminate",
-              "issues": [
-                "foreign:amount_missing"
-              ]
-            },
-            "issues": [
-              "inst:amount_missing",
-              "foreign:amount_missing",
-              "history_date_mismatch:20261229"
-            ]
-          }
-        },
-        "category": "VOLUME_SURGE",
-        "grade": "C",
-        "score": 16,
-        "reasons": [
-          {
-            "label": "대규모 거래대금 556억",
-            "score": 10
-          },
-          {
-            "label": "거래량 2.5배 유입",
-            "score": 10
-          }
-        ],
-        "passedFilter": true
-      }
-    ],
+    "volumeSurge": [],
     "strongDemand": [],
     "momentum": []
   },
-  "updatedAt": "2026-12-30T01:38:30.155Z"
+  "suppressed": {
+    "reason": "시장 급락(코스피 -1.55%, 코스닥 0.99%)"
+  },
+  "updatedAt": "2026-12-30T02:05:06.325Z"
 }
