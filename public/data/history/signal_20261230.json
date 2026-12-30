@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261230",
   "market": {
-    "kospiChange": -1.37,
-    "kosdaqChange": 0.61,
-    "kospiVolume": 20863.71,
+    "kospiChange": -1.48,
+    "kosdaqChange": 0.33,
+    "kospiVolume": 30309.28,
     "isIntraday": true,
-    "fetchedAt": "2026-12-30T00:35:06.263Z",
+    "fetchedAt": "2026-12-30T01:05:06.727Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5166.65",
-          "bstp_nmix_prdy_vrss": "-71.79",
-          "bstp_nmix_prdy_ctrt": "-1.37",
+          "bstp_nmix_prpr": "5160.65",
+          "bstp_nmix_prdy_vrss": "-77.79",
+          "bstp_nmix_prdy_ctrt": "-1.48",
           "prdy_vrss_sign": "5",
-          "acml_vol": "32191",
-          "acml_tr_pbmn": "2086371"
+          "acml_vol": "47882",
+          "acml_tr_pbmn": "3030928"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "766.41",
-          "bstp_nmix_prdy_vrss": "4.61",
-          "bstp_nmix_prdy_ctrt": "0.61",
+          "bstp_nmix_prpr": "764.35",
+          "bstp_nmix_prdy_vrss": "2.55",
+          "bstp_nmix_prdy_ctrt": "0.33",
           "prdy_vrss_sign": "2",
-          "acml_vol": "141803",
-          "acml_tr_pbmn": "2415183"
+          "acml_vol": "200320",
+          "acml_tr_pbmn": "3403833"
         }
       }
     }
@@ -48,15 +48,15 @@
             "checkedOn": "20261230",
             "securityGroup": "ST"
           },
-          "price": 39250,
-          "priceChange": 5600,
-          "changePct": 16.64,
+          "price": 39000,
+          "priceChange": 5350,
+          "changePct": 15.9,
           "open": 33400,
-          "high": 39300,
+          "high": 40250,
           "low": 33300,
-          "volume": 773137,
+          "volume": 1372400,
           "avgVolume20": 232385,
-          "marketCap": 27794
+          "marketCap": 27617
         },
         "supply": {
           "code": "450080",
@@ -99,14 +99,94 @@
         },
         "category": "VOLUME_SURGE",
         "grade": "C",
-        "score": 16,
+        "score": 32,
         "reasons": [
           {
-            "label": "거래량 3.3배 유입",
+            "label": "대규모 거래대금 535억",
             "score": 10
           },
           {
-            "label": "+16.6% 급등",
+            "label": "거래량 6배 폭발",
+            "score": 20
+          },
+          {
+            "label": "+15.9% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "322000",
+          "name": "HD현대에너지솔루션",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261230",
+            "securityGroup": "ST"
+          },
+          "price": 112500,
+          "priceChange": 3300,
+          "changePct": 3.02,
+          "open": 108800,
+          "high": 117100,
+          "low": 107000,
+          "volume": 464374,
+          "avgVolume20": 199524,
+          "marketCap": 12600
+        },
+        "supply": {
+          "code": "322000",
+          "instNetBuy": 0,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261230",
+            "inst": {
+              "observationDate": "20261230",
+              "quantitySource": "ranking",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261230",
+              "quantitySource": "ranking",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:amount_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261229"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 16,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 522억",
+            "score": 10
+          },
+          {
+            "label": "거래량 2.3배 유입",
             "score": 10
           }
         ],
@@ -116,5 +196,5 @@
     "strongDemand": [],
     "momentum": []
   },
-  "updatedAt": "2026-12-30T00:38:36.313Z"
+  "updatedAt": "2026-12-30T01:08:30.309Z"
 }
