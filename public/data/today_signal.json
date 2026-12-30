@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261230",
   "market": {
-    "kospiChange": -1.46,
-    "kosdaqChange": -0.12,
-    "kospiVolume": 5197.06,
+    "kospiChange": -1.37,
+    "kosdaqChange": 0.61,
+    "kospiVolume": 20863.71,
     "isIntraday": true,
-    "fetchedAt": "2026-12-30T00:05:09.386Z",
+    "fetchedAt": "2026-12-30T00:35:06.263Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5162.17",
-          "bstp_nmix_prdy_vrss": "-76.27",
-          "bstp_nmix_prdy_ctrt": "-1.46",
+          "bstp_nmix_prpr": "5166.65",
+          "bstp_nmix_prdy_vrss": "-71.79",
+          "bstp_nmix_prdy_ctrt": "-1.37",
           "prdy_vrss_sign": "5",
-          "acml_vol": "8157",
-          "acml_tr_pbmn": "519706"
+          "acml_vol": "32191",
+          "acml_tr_pbmn": "2086371"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "760.91",
-          "bstp_nmix_prdy_vrss": "-0.89",
-          "bstp_nmix_prdy_ctrt": "-0.12",
-          "prdy_vrss_sign": "5",
-          "acml_vol": "30707",
-          "acml_tr_pbmn": "586883"
+          "bstp_nmix_prpr": "766.41",
+          "bstp_nmix_prdy_vrss": "4.61",
+          "bstp_nmix_prdy_ctrt": "0.61",
+          "prdy_vrss_sign": "2",
+          "acml_vol": "141803",
+          "acml_tr_pbmn": "2415183"
         }
       }
     }
@@ -35,9 +35,86 @@
   "signals": {
     "instBuy": [],
     "foreignBuy": [],
-    "volumeSurge": [],
+    "volumeSurge": [
+      {
+        "stock": {
+          "code": "450080",
+          "name": "에코프로머티",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261230",
+            "securityGroup": "ST"
+          },
+          "price": 39250,
+          "priceChange": 5600,
+          "changePct": 16.64,
+          "open": 33400,
+          "high": 39300,
+          "low": 33300,
+          "volume": 773137,
+          "avgVolume20": 232385,
+          "marketCap": 27794
+        },
+        "supply": {
+          "code": "450080",
+          "instNetBuy": 0,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261230",
+            "inst": {
+              "observationDate": "20261230",
+              "quantitySource": "ranking",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261230",
+              "quantitySource": "ranking",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:amount_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261229"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 16,
+        "reasons": [
+          {
+            "label": "거래량 3.3배 유입",
+            "score": 10
+          },
+          {
+            "label": "+16.6% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      }
+    ],
     "strongDemand": [],
     "momentum": []
   },
-  "updatedAt": "2026-12-30T00:08:46.654Z"
+  "updatedAt": "2026-12-30T00:38:36.313Z"
 }
