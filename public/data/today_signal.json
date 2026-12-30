@@ -2,11 +2,11 @@
   "status": "completed",
   "date": "20261230",
   "market": {
-    "kospiChange": -1.55,
-    "kosdaqChange": 0.99,
-    "kospiVolume": 43447.44,
+    "kospiChange": -1.48,
+    "kosdaqChange": 1.26,
+    "kospiVolume": 48015.2,
     "isIntraday": true,
-    "fetchedAt": "2026-12-30T02:05:06.324Z",
+    "fetchedAt": "2026-12-30T02:35:06.168Z",
     "quality": {
       "status": "valid",
       "issues": [],
@@ -14,20 +14,20 @@
       "tradingValueUnit": "MILLION_KRW",
       "raw": {
         "kospi": {
-          "bstp_nmix_prpr": "5157.26",
-          "bstp_nmix_prdy_vrss": "-81.18",
-          "bstp_nmix_prdy_ctrt": "-1.55",
+          "bstp_nmix_prpr": "5160.80",
+          "bstp_nmix_prdy_vrss": "-77.64",
+          "bstp_nmix_prdy_ctrt": "-1.48",
           "prdy_vrss_sign": "5",
-          "acml_vol": "69725",
-          "acml_tr_pbmn": "4344744"
+          "acml_vol": "78584",
+          "acml_tr_pbmn": "4801520"
         },
         "kosdaq": {
-          "bstp_nmix_prpr": "769.34",
-          "bstp_nmix_prdy_vrss": "7.54",
-          "bstp_nmix_prdy_ctrt": "0.99",
+          "bstp_nmix_prpr": "771.40",
+          "bstp_nmix_prdy_vrss": "9.60",
+          "bstp_nmix_prdy_ctrt": "1.26",
           "prdy_vrss_sign": "2",
-          "acml_vol": "272439",
-          "acml_tr_pbmn": "4431193"
+          "acml_vol": "297535",
+          "acml_tr_pbmn": "4802779"
         }
       }
     }
@@ -35,12 +35,309 @@
   "signals": {
     "instBuy": [],
     "foreignBuy": [],
-    "volumeSurge": [],
+    "volumeSurge": [
+      {
+        "stock": {
+          "code": "450080",
+          "name": "에코프로머티",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261230",
+            "securityGroup": "ST"
+          },
+          "price": 39900,
+          "priceChange": 6250,
+          "changePct": 18.57,
+          "open": 33400,
+          "high": 40700,
+          "low": 33300,
+          "volume": 2099005,
+          "avgVolume20": 232385,
+          "marketCap": 28255
+        },
+        "supply": {
+          "code": "450080",
+          "instNetBuy": 0,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261230",
+            "inst": {
+              "observationDate": "20261230",
+              "quantitySource": "ranking",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261230",
+              "quantitySource": "ranking",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:amount_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261229"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 32,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 838억",
+            "score": 10
+          },
+          {
+            "label": "거래량 9배 폭발",
+            "score": 20
+          },
+          {
+            "label": "+18.6% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "0015S0",
+          "name": "페스카로",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261230",
+            "securityGroup": "ST"
+          },
+          "price": 16100,
+          "priceChange": 3190,
+          "changePct": 24.71,
+          "open": 13500,
+          "high": 16240,
+          "low": 12750,
+          "volume": 5642448,
+          "avgVolume20": 1852082,
+          "marketCap": 1589
+        },
+        "supply": {
+          "code": "0015S0",
+          "instNetBuy": null,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": null,
+          "instConsecutiveDays": -1,
+          "foreignNetBuy": null,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": null,
+          "foreignConsecutiveDays": 1,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261230",
+            "inst": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:quantity_missing",
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": null,
+              "quantitySource": "missing",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:quantity_missing",
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:quantity_missing",
+              "inst:amount_missing",
+              "foreign:quantity_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261229"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 24,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 908억",
+            "score": 10
+          },
+          {
+            "label": "거래량 3.0배 유입",
+            "score": 10
+          },
+          {
+            "label": "+24.7% 급등",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      },
+      {
+        "stock": {
+          "code": "322000",
+          "name": "HD현대에너지솔루션",
+          "market": "KOSPI",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261230",
+            "securityGroup": "ST"
+          },
+          "price": 111400,
+          "priceChange": 2200,
+          "changePct": 2.01,
+          "open": 108800,
+          "high": 117100,
+          "low": 107000,
+          "volume": 550331,
+          "avgVolume20": 199524,
+          "marketCap": 12477
+        },
+        "supply": {
+          "code": "322000",
+          "instNetBuy": 0,
+          "instNetBuyAmt": null,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": null,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW",
+          "quality": {
+            "expectedDate": "20261230",
+            "inst": {
+              "observationDate": "20261230",
+              "quantitySource": "ranking",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "inst:amount_missing"
+              ]
+            },
+            "foreign": {
+              "observationDate": "20261230",
+              "quantitySource": "ranking",
+              "amountSource": "missing",
+              "direction": "indeterminate",
+              "issues": [
+                "foreign:amount_missing"
+              ]
+            },
+            "issues": [
+              "inst:amount_missing",
+              "foreign:amount_missing",
+              "history_date_mismatch:20261229"
+            ]
+          }
+        },
+        "category": "VOLUME_SURGE",
+        "grade": "C",
+        "score": 16,
+        "reasons": [
+          {
+            "label": "대규모 거래대금 613억",
+            "score": 10
+          },
+          {
+            "label": "거래량 2.8배 유입",
+            "score": 10
+          }
+        ],
+        "passedFilter": true
+      }
+    ],
     "strongDemand": [],
-    "momentum": []
+    "momentum": [
+      {
+        "stock": {
+          "code": "0015S0",
+          "name": "페스카로",
+          "market": "KOSDAQ",
+          "instrumentType": "STOCK",
+          "classification": {
+            "source": "KIS:CTPF1002R",
+            "version": 1,
+            "checkedOn": "20261230",
+            "securityGroup": "ST"
+          },
+          "price": 16100,
+          "priceChange": 3190,
+          "changePct": 24.71,
+          "open": 13500,
+          "high": 16240,
+          "low": 12750,
+          "volume": 5642448,
+          "avgVolume20": 1852082,
+          "marketCap": 1589
+        },
+        "supply": {
+          "code": "0015S0",
+          "instNetBuy": 0,
+          "instNetBuyAmt": 0,
+          "instNetBuyEstimatedAmt": 0,
+          "instConsecutiveDays": 0,
+          "foreignNetBuy": 0,
+          "foreignNetBuyAmt": 0,
+          "foreignNetBuyEstimatedAmt": 0,
+          "foreignConsecutiveDays": 0,
+          "foreignHoldPct": 0,
+          "netBuyAmtUnit": "MILLION_KRW"
+        },
+        "category": "MOMENTUM",
+        "grade": "B",
+        "score": 48,
+        "reasons": [
+          {
+            "label": "거래대금 908억 통과",
+            "score": 10
+          },
+          {
+            "label": "거래량 3.0배",
+            "score": 15
+          },
+          {
+            "label": "+24.7% 강세파동",
+            "score": 20
+          },
+          {
+            "label": "고가 근접 마감 (돌파 형태)",
+            "score": 15
+          }
+        ],
+        "passedFilter": true
+      }
+    ]
   },
-  "suppressed": {
-    "reason": "시장 급락(코스피 -1.55%, 코스닥 0.99%)"
-  },
-  "updatedAt": "2026-12-30T02:05:06.325Z"
+  "updatedAt": "2026-12-30T02:38:31.089Z"
 }
